@@ -1,0 +1,135 @@
+{
+  "coordinate_registration": {
+    "source_center_px": [
+      768,
+      178
+    ],
+    "eye_axis_neutralization_deg": 5.572197803963809,
+    "meters_per_source_px": 0.00094,
+    "eye_axis_z_m": 0.116,
+    "scope": "One authored similarity registration for all source features; not calibrated camera/3D dimensions or anatomical asymmetry."
+  },
+  "outline_z_halfwidth_frontdepth_backdepth_centery": [
+    [
+      0.027,
+      0,
+      0,
+      0,
+      -0.05
+    ],
+    [
+      0.035,
+      0.023,
+      0.025,
+      0.015,
+      -0.03
+    ],
+    [
+      0.048,
+      0.043,
+      0.05,
+      0.028,
+      -0.014
+    ],
+    [
+      0.065,
+      0.056,
+      0.062,
+      0.05,
+      -0.006
+    ],
+    [
+      0.085,
+      0.067,
+      0.069,
+      0.07,
+      0
+    ],
+    [
+      0.105,
+      0.074,
+      0.074,
+      0.083,
+      0
+    ],
+    [
+      0.125,
+      0.077,
+      0.074,
+      0.086,
+      0
+    ],
+    [
+      0.145,
+      0.078,
+      0.073,
+      0.086,
+      0.002
+    ],
+    [
+      0.17,
+      0.073,
+      0.067,
+      0.08,
+      0.003
+    ],
+    [
+      0.195,
+      0.06,
+      0.053,
+      0.065,
+      0.006
+    ],
+    [
+      0.215,
+      0.041,
+      0.036,
+      0.042,
+      0.006
+    ],
+    [
+      0.23,
+      0,
+      0,
+      0,
+      0.006
+    ]
+  ],
+  "front_cross_section_power": 0.5,
+  "nose": {
+    "source_tip_px": [
+      770,
+      201
+    ],
+    "tip_depth_m": 0.0085,
+    "tip_sigma_x_m": 0.006,
+    "tip_sigma_z_m": 0.007,
+    "bridge_depth_m": 0.0015
+  },
+  "eye_surface": {
+    "bulge_m": 0.0018,
+    "rim_depth_m": 0.0006,
+    "rim_sigma_m": 0.001,
+    "inner_boundary_recess_m": 0.0016,
+    "inner_bulge_m": 0.0028
+  },
+  "mouth": {
+    "seam_recess_m": 0.00035,
+    "lip_ridge_m": 0.0003
+  },
+  "grid_step_m": 0.0035,
+  "detail_step_m": 0.0015,
+  "scope": "New authored face/head surface with source-defined feature boundaries. No reused rejected geometry/UV/materials, no paid or external model download. Original four canonical PNGs unchanged. Not an animation-ready topology.",
+  "elliptic_crown_from_z_m": 0.145,
+  "elliptic_crown_top_z_m": 0.23,
+  "side_support_angles_degrees": [
+    65,
+    72,
+    78,
+    82,
+    85,
+    87,
+    88.5,
+    89.3
+  ]
+}

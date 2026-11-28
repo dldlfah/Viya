@@ -1,0 +1,6 @@
+{
+  "archives_directory": "rejected_trials/",
+  "trial_count": 5,
+  "file_count": 52,
+  "every_original_file_sha256_verified_before_repackaging": true
+}

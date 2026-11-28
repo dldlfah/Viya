@@ -1,0 +1,27 @@
+{
+  "date_kst": "2026-11-29",
+  "starting_remote_head": "98f95eb3ad2d7374453dc9c3737bbb39248b713d",
+  "model_sha256": "99a58339b70973ca14e97ef2fe09fd95a3e50acb2a562610b9d187dbabb21312",
+  "blender_version": "4.3.2",
+  "final_render_views": 6,
+  "final_color_renders": 6,
+  "final_clay_renders": 6,
+  "independent_reopen_renders": 1,
+  "code_and_input_sha256_at_delivery": {
+    "build_face.py": "b76f02eabe956814950d44140911fceccc5af1b10633615adcb3ef834aae1559",
+    "author_mask.py": "62278e51bc45517376b5774803f58a0cc031b0a52bd5c46e630079e9bb478e66",
+    "make_review.py": "2f93b030a3fc4f5697bd3851985df7ee29f7a9eb43b8b5542d32c9f1c48ff11b",
+    "parameters.json": "82eddd77497a0d6c53159db2f231468878fd1584287b6c23aa36e7a80ecffbe7",
+    "source_registration.json": "4bc75b911d0b50cb192ad071a6c38e880c720c4ff1040db336dbfb8f522ba37f",
+    "source_skin_mask.png": "d0128819b264daf815ff97a2db87feb6a1978046152c8f666649e113fca37b63",
+    "source_mask_record.json": "8f9f2da66133d90d1d6ffd16309fee907228c16c65232cfed6d3a8ac5c2dd396",
+    "style_reference_registry.json": "3d852a256f763a6ec9ba018b2731afed850fb5b9ba998d76b562191e03ae24cb"
+  },
+  "paid_submissions": 0,
+  "actual_credit_deduction": 0,
+  "account_balance_queried": false,
+  "external_models_downloaded": false,
+  "official_api_reference": "https://docs.blender.org/api/main/mathutils.geometry.html#mathutils.geometry.delaunay_2d_cdt",
+  "game_code_or_runtime_assets_changed": false,
+  "producer_face_approval": false
+}

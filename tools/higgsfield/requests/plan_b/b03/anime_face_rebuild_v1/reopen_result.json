@@ -1,0 +1,60 @@
+{
+  "model_sha256": "99a58339b70973ca14e97ef2fe09fd95a3e50acb2a562610b9d187dbabb21312",
+  "geometry_topology_equal": true,
+  "packed_original_image_and_mask_equal": true,
+  "maximum_reopened_analytical_uv_error": 2.9799671175112508e-08,
+  "maximum_reopened_alpha_error": 2.968846168904804e-08,
+  "object_transforms": {
+    "VIYA_anime_head_REBUILD_UNAPPROVED": {
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "L_ear_context_UNAPPROVED": {
+      "location": [
+        -0.07599999755620956,
+        0.0020000000949949026,
+        0.1120000034570694
+      ],
+      "scale": [
+        0.006000000052154064,
+        0.008999999612569809,
+        0.017000000923871994
+      ]
+    },
+    "R_ear_context_UNAPPROVED": {
+      "location": [
+        0.07599999755620956,
+        0.0020000000949949026,
+        0.1120000034570694
+      ],
+      "scale": [
+        0.006000000052154064,
+        0.008999999612569809,
+        0.017000000923871994
+      ]
+    },
+    "Neck_context_UNAPPROVED": {
+      "location": [
+        0.0,
+        0.014000000432133675,
+        0.02500000037252903
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "no_external_blend_dependencies": true,
+  "armatures": 0,
+  "scope": "File/mesh persistence only; visual judgement remains separate."
+}

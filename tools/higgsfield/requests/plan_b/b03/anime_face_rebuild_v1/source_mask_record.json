@@ -1,0 +1,18 @@
+{
+  "source_sha256": "28131fc01dbff28b3a5475ee2f73fcb37e5f9d7e81ab26477e9a1ce092b2b11b",
+  "mask_sha256": "d0128819b264daf815ff97a2db87feb6a1978046152c8f666649e113fca37b63",
+  "size_px": [
+    1536,
+    2048
+  ],
+  "color_source_unchanged": true,
+  "mask_nonzero_pixels": 8056,
+  "dark_hair_rejection_outside_feature_guards": 12,
+  "underpaint_linear_rgb": [
+    0.9215818562772946,
+    0.5906188409193369,
+    0.5209955732043543
+  ],
+  "method": "Visible-face polygon plus source eye/brow/mouth/nose guard bands; reject dark brown pixels outside guards. Gaussian .65px native-source mask feather. No color redraw, upscale, inferred hair/skin detail or source image rewrite.",
+  "limitations": "This mask is an authored segmentation. Protected feature bands may still include small source occlusions; inspect all views."
+}

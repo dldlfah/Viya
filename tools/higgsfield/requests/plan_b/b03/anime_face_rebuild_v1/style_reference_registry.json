@@ -1,0 +1,81 @@
+{
+  "source": "Producer-supplied screenshots in the same conversation, 2026-11-29 KST. Resolve exact filename and hash from the attachments if needed.",
+  "reference_role": "Surface continuity, stylized anatomy and cohesive adult character finish; not a replacement VIYA design.",
+  "files": [
+    {
+      "filename": "image(20261128-205447).png",
+      "sha256": "4c8f5bb7960b17cbbc46dba9264c911b91c098c4ad8b90d1e5c261707494c3e7",
+      "role": "face_surface_quality"
+    },
+    {
+      "filename": "image(20261128-205751).png",
+      "sha256": "6350725eb56e56061be552a3632466c96964779a524b2306d508db7c1ce4ff83",
+      "role": "anime_proportion"
+    },
+    {
+      "filename": "image(20261128-210101).png",
+      "sha256": "aae9b95da7e57357b48a7aa7de2459745fb5b6f926345db13d28ee0fc5c44acd",
+      "role": "clay_and_wire_geometry"
+    },
+    {
+      "filename": "image(20261128-210135).png",
+      "sha256": "cfb2ee54e68dc63fa4e3f1b8fd63e7e353455a3ba8e164545683324f409a5f02",
+      "role": "clay_and_wire_geometry"
+    },
+    {
+      "filename": "image(20261128-210208).png",
+      "sha256": "d5cd88156abb0933c0bf2912a005adb3a5adc32f8df03c83e2f7fe187f0ee7a9",
+      "role": "clay_and_wire_geometry"
+    },
+    {
+      "filename": "image(20261128-210229).png",
+      "sha256": "f16baccab3a130dedf36a4dff1f97389f7accb6c9548f8a1c64e8d02c9f82a8e",
+      "role": "clay_and_wire_geometry"
+    },
+    {
+      "filename": "image(20261128-210447).png",
+      "sha256": "46bd443c27fbd1e38463a01a98dc80ac95f141399d35490f3e5f8874eafb02ac",
+      "role": "adult_stylized_full_character"
+    },
+    {
+      "filename": "image(20261128-210453).png",
+      "sha256": "b81339f3fcb13864e0bb056167ced40408bbf99117b8dce9805d0b57a30db2e6",
+      "role": "adult_stylized_full_character"
+    },
+    {
+      "filename": "image(20261128-210501).png",
+      "sha256": "a06d8e7bdf1cc1e305f39b0dc0f8f859cc24c7cca1cf2402469a07dc381d21da",
+      "role": "adult_stylized_full_character"
+    },
+    {
+      "filename": "image(20261128-210508).png",
+      "sha256": "20324a52c76a47282d81bf613a7f933246695be6fc677c462736445fd2a9a738",
+      "role": "adult_stylized_full_character"
+    },
+    {
+      "filename": "image(20261128-210517).png",
+      "sha256": "6cb81ea78931ea96bb825dc886b670caacf996b7aea44051e576796a6032979a",
+      "role": "adult_stylized_full_character"
+    },
+    {
+      "filename": "image(20261128-210525).png",
+      "sha256": "252fbdcde432fcd0da30e6937a4018d910c2daf244cec742a14d3c328ff431b2",
+      "role": "adult_stylized_full_character"
+    },
+    {
+      "filename": "image(20261128-210532).png",
+      "sha256": "58e478b1b942cc3e1566191c322c2e47f071bda77b95d07c7cc1d386c366a086",
+      "role": "adult_stylized_full_character"
+    },
+    {
+      "filename": "image(20261128-210541).png",
+      "sha256": "055332917ca87faca2183e835b24cb1f5ccab646d269912252629fd3a4243be9",
+      "role": "adult_stylized_full_character"
+    }
+  ],
+  "third_party_geometry_downloaded_or_used": false,
+  "screenshot_pixels_used_in_final_texture": false,
+  "private_browser_screenshots_copied_to_repository": false,
+  "licensing_and_rig_quality": "Not established by screenshots. No third-party model reuse performed.",
+  "identity_sources": "Existing four VIYA PNGs in candidate_03/references remain the working design source. Face acceptance and final appearance approval remain pending."
+}

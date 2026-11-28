@@ -1,0 +1,63 @@
+{
+  "status": "CONNECTED_FACE_REBUILD_WORKBASE_NOT_COMPLETE_FACE",
+  "new_construction_route_adopted_as_editable_workbase": true,
+  "whole_face_visual_pass": false,
+  "producer_face_accepted": false,
+  "four_reference_hashes_unchanged": true,
+  "previous_R7_unchanged": true,
+  "reopened_decoded_rgba_identical": true,
+  "known_source_feature_mask_visibility": {
+    "left_iris": {
+      "source_px": [
+        727,
+        182
+      ],
+      "mask_byte": 255
+    },
+    "right_iris": {
+      "source_px": [
+        809,
+        174
+      ],
+      "mask_byte": 255
+    },
+    "left_glint": {
+      "source_px": [
+        737,
+        178
+      ],
+      "mask_byte": 255
+    },
+    "nose_mark": {
+      "source_px": [
+        770,
+        202
+      ],
+      "mask_byte": 255
+    },
+    "mouth_arch": {
+      "source_px": [
+        772,
+        224
+      ],
+      "mask_byte": 255
+    }
+  },
+  "geometry_scope": "Independent connected skin rim/recessed eye wall/curved eye surface. Ears and neck are separate provisional context forms. No prior CC0/Meshy or rejected procedural surface imported.",
+  "visual_findings": [
+    "Previous cheek ledge/gaunt lower face is replaced by a continuous authored head surface.",
+    "Source eye/brow/mouth layout is carried by one similarity registration, rather than relocating individual features to old human anatomy.",
+    "Dark/lighter hair contamination and stale UV binding from local trials were rejected and corrected.",
+    "Horizontal side facet/shadow bands were resolved by actual angular support sampling; diagnostic subdivision/shadow-offset probes were not adopted.",
+    "The eye rim now connects through an actual recessed wall to its curved surface; the raised double-mouth-ridge trial was reduced.",
+    "Current eyelid/eye-volume and whole-face proportions, oblique cheek/chin silhouette, partial source brow/occlusion and color-mask edges remain incomplete.",
+    "The drawn source is uncalibrated and partly occluded. One 2D registration does not establish physical anatomical asymmetry or exact3D source camera."
+  ],
+  "next": "Compare and refine the whole mature head proportions, eye expression and nose/mouth/chin silhouettes against front and both profile drawings, preserving the new eye wall and registered front layout. Repeat clay/color/multi-view checks before producer face acceptance.",
+  "paid_submissions": 0,
+  "spent_credits": 0,
+  "game_integration": false,
+  "scope": "Mesh topology/file/UV persistence only. No full self-intersection/contact, skinning/animation, game/mobile performance or final art approval.",
+  "rejected_trial_archive": "rejected_trials/",
+  "rejected_trial_count": 5
+}

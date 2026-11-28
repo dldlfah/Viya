@@ -1,0 +1,36 @@
+{
+  "archives": [
+    {
+      "path": "rejected_trials/trial01_invalid_attribute_binding.zip",
+      "sha256": "36beb1bc38fc538e2906d78b6aad88536e2cf9ba4bf2422bddeab631895fb3a2",
+      "bytes": 5524800,
+      "files": 10
+    },
+    {
+      "path": "rejected_trials/trial02_hair_spill.zip",
+      "sha256": "d912bad975c1d0f5e23163a9be99f8185e1d896796678cb4d738e3b1c7d4e883",
+      "bytes": 5452948,
+      "files": 10
+    },
+    {
+      "path": "rejected_trials/trial03_residual_occlusion.zip",
+      "sha256": "e526bb17ff2c6c5c8e88bc6d408e7bdee13dc4bc7716e0ae4f63797d9edff3dc",
+      "bytes": 5348050,
+      "files": 9
+    },
+    {
+      "path": "rejected_trials/trial04_sparse_side_sampling.zip",
+      "sha256": "d29cbe899778058fbdda45fd078d86d1428638067a8787718a6090b4a4b5dc1c",
+      "bytes": 6197895,
+      "files": 14
+    },
+    {
+      "path": "rejected_trials/trial05_shallow_eye_rims.zip",
+      "sha256": "a79a3d3de94e596ecb100f53fcc0736cb35cf3d72d5c3f76a49bef67b5fdff45",
+      "bytes": 5620515,
+      "files": 9
+    }
+  ],
+  "original_file_count": 52,
+  "all_original_bytes_verified": true
+}
