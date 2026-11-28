@@ -1,0 +1,9 @@
+{
+  "model_sha256": "b486e809f1db0412d6af6e4786f404e18cc3c6b54ed5f21968af6d3297840e1a",
+  "final_local_trial": 6,
+  "parameters_sha256": "0676d609e20c3ae69e433cbc8a5a503a0fdc9ae9c7c3eb676172adbf1bdd7b4e",
+  "builder_sha256": "6322672a2b197fc2d42a2c9dbe2cf756348394be5e087e986d072423a3276802",
+  "actual_geometry_and_reopen_report": "build_result.json / reopen_result.json",
+  "no_paid_external_job": true,
+  "review_builder_sha256": "a341c7ce0acda1339e6952e40cfc94506bcad491bbd875e460659ba59e292b0d"
+}

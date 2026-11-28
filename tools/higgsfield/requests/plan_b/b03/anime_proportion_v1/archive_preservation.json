@@ -1,0 +1,7 @@
+{
+  "archive": "rejected_trials.zip",
+  "trials": 5,
+  "files": 43,
+  "all_original_file_bytes_sha256_verified": true,
+  "method": "Read every written zip entry and compare SHA256 before removing duplicate unpacked packaging files."
+}

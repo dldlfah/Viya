@@ -1,0 +1,18 @@
+{
+  "date_kst": "2026-11-29",
+  "producer_decision": "REVISION_REQUIRED_ANIME_DRAWING_PROPORTIONS_NOT_HUMAN_ANATOMY",
+  "face_accepted": false,
+  "scope": "Change the face construction basis, starting with eye size/exaggerated anime proportions. Preserve the exact adult VIYA reference identity; not merely a shader/color correction.",
+  "user_feedback": [
+    "지금 수정한걸 보니 , 사람의 구조를 실사처럼 그대로 따라 하려고 해서 그래. 원화의 작화처럼 충분히 표현해야 같아.",
+    "그게 아니라, 눈 크기부터 , 원화는 애니메이션의 한 작화인데, 3D모델을 실제 사람처럼 만들려고 하니, 작화랑 갭이 크게 벌어지는거야. 사람의 모양새로 눈을 다듬으려 하니 , 과장된 애니의 표현을 못만드는거지. 지금의 갭을 벗어나"
+  ],
+  "supersedes_pending_decision": "tools/higgsfield/requests/plan_b/b03/lip_chin_refinement_v1/producer_decision_request.json",
+  "previous_pipeline_error": "Human-anatomy-normalized editing/eye contraction was treated as a visual target. The producer rejects that basis; the4-source drawing proportions and graphic exaggeration are the target.",
+  "not_authorized_by_this_feedback": [
+    "new paid budget",
+    "whole-character/game acceptance",
+    "body/costume/rig expansion before face review"
+  ],
+  "next_principle": "Keep the intended exaggerated eye proportion while fixing the surrounding face support/planes; do not cure structural artifacts by reverting to human-sized eyes."
+}

@@ -1,0 +1,125 @@
+{
+  "input_sha256": "745744338831d2fca5f89de48801e5582c02052417a2c52f4d3aa34ecef087cb",
+  "new_keys": [
+    "R7_AnimeEyes",
+    "R7_AnimeJaw",
+    "R7_SimpleNoseMouth"
+  ],
+  "key_values": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "nose": {
+    "center_z_m": 0.087,
+    "sigma_x_m": 0.016,
+    "sigma_z_m": 0.011,
+    "plane_y_m": -0.08,
+    "depth_fraction": 0.7,
+    "maximum_depth_retraction_m": 0.007,
+    "width_fraction": 0,
+    "lower_z_gate_m": [
+      0.071,
+      0.078
+    ],
+    "upper_z_gate_m": [
+      0.1,
+      0.11
+    ]
+  },
+  "mouth": {
+    "center_z_m": 0.065,
+    "sigma_x_m": 0.021,
+    "sigma_z_m": 0.007,
+    "plane_y_m": -0.082,
+    "depth_fraction": 0.4,
+    "maximum_depth_retraction_m": 0.005,
+    "lower_z_gate_m": [
+      0.049,
+      0.056
+    ],
+    "upper_z_gate_m": [
+      0.073,
+      0.08
+    ]
+  },
+  "maximum_authored_combined_displacement_m": 0.025,
+  "scope": "Deliberately exaggerated anime-proportion direction study requested by the producer. Authoring ratios, not calibrated dimensions from drawings. Existing topology/UV/old keys and image bytes retained; human anatomical proportions are not the visual acceptance target.",
+  "revision_reason": "Keep the enlarged anime eye ratios. Exclude nasal-wing folds from the orbital field and remove extra nose narrowing after component fan diagnostics.",
+  "shared_mapping": {
+    "x_knots_m": [
+      0,
+      0.01,
+      0.0177,
+      0.0359445,
+      0.04845,
+      0.065,
+      0.085,
+      0.11
+    ],
+    "x_targets_m": [
+      0,
+      0.009,
+      0.0135,
+      0.0385,
+      0.0565,
+      0.071,
+      0.087,
+      0.11
+    ],
+    "z_knots_m": [
+      -0.04,
+      0.0,
+      0.03,
+      0.065,
+      0.085,
+      0.101,
+      0.12,
+      0.145,
+      0.18,
+      0.24
+    ],
+    "z_targets_m": [
+      -0.04,
+      0.0,
+      0.03,
+      0.064,
+      0.078,
+      0.098,
+      0.127,
+      0.148,
+      0.18,
+      0.24
+    ],
+    "eye_x_z_gate_m": [
+      0.065,
+      0.09,
+      0.145,
+      0.18
+    ],
+    "jaw_width_fraction": 0.055,
+    "global_scope": "One monotone X/Z coordinate field applied to skin and both eye helpers, preserving depth relationship. Authored animation drawing proportion study, not calibrated3D source reconstruction."
+  },
+  "cheek": {
+    "x_gate_m": [
+      0.075,
+      0.092
+    ],
+    "center_exclusion_m": [
+      0.014,
+      0.033
+    ],
+    "lower_z_gate_m": [
+      0.028,
+      0.045
+    ],
+    "upper_z_gate_m": [
+      0.088,
+      0.104
+    ],
+    "ellipse_x_radius_m": 0.1,
+    "front_y_depth_m": 0.084,
+    "blend_fraction": 0.7,
+    "lower_width_fraction": 0.1
+  }
+}

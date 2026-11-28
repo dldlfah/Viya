@@ -1,0 +1,55 @@
+{
+  "status": "ANIME_PROPORTION_DIRECTION_STUDY_NOT_FACE_ACCEPTED",
+  "geometry_ratios": {
+    "eye_left": {
+      "width": {
+        "before_mm": 30.77910467982292,
+        "after_mm": 43.02310664206743,
+        "ratio": 1.3978024081470766
+      },
+      "height": {
+        "before_mm": 10.550789535045624,
+        "after_mm": 17.26469397544861,
+        "ratio": 1.636341424317299
+      }
+    },
+    "eye_right": {
+      "width": {
+        "before_mm": 30.782006680965424,
+        "after_mm": 43.02527289837599,
+        "ratio": 1.397741003187469
+      },
+      "height": {
+        "before_mm": 10.550819337368011,
+        "after_mm": 17.264731228351593,
+        "ratio": 1.6363403330398056
+      }
+    }
+  },
+  "authored_not_source_calibrated": true,
+  "four_source_hashes_match": true,
+  "input_blend_unchanged": true,
+  "old_controls_topology_all_uv_preserved": true,
+  "packed_image_bytes_unchanged": true,
+  "zero_new_keys_front_matches_input_rgba": true,
+  "reopened_rgba_equal": true,
+  "visual_findings": [
+    "Eye opening is visibly larger than R6; coherent shared deformation avoids the exposed helper discs from trial03.",
+    "Cheek/nose/mouth silhouette and overall expression still differ from the drawing. This is not a finished anime face.",
+    "The final local cheek fill reduces the hollow but the oblique cheek contour still protrudes; the face is visually unaccepted. Profiles are cross-checks, not calibrated source reconstructions."
+  ],
+  "rejected_trials": [
+    "trial01_orbit_ridge",
+    "trial02_bridge_fold",
+    "trial03_exposed_helpers",
+    "trial04_broad_field_fold",
+    "trial05_shared_map_cheeks"
+  ],
+  "next": "Reconstruct the connected cheek/nose/mouth and eye contours around the drawing proportions; keep the intended anime exaggeration rather than human-normalizing the eyes. Recheck geometry and paint together.",
+  "paid_submissions": 0,
+  "spent_credits": 0,
+  "game_integration": false,
+  "producer_face_accepted": false,
+  "scope": "Control and file persistence PASS only. No full surface contact/self-intersection, rig, game or device acceptance.",
+  "rejected_trial_archive": "rejected_trials.zip"
+}

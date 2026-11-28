@@ -1,0 +1,10 @@
+{
+  "output_sha256": "b486e809f1db0412d6af6e4786f404e18cc3c6b54ed5f21968af6d3297840e1a",
+  "old_keys_topology_uv_equal": true,
+  "new_keys_preserved": true,
+  "image_bytes_and_materials_preserved": true,
+  "geometry_audit_metrics_csv_equal": true,
+  "external_blend_dependencies": 0,
+  "armatures": 0,
+  "scope": "File/control persistence only, not source likeness, full contact/self-intersection, rig/game/device or producer acceptance."
+}

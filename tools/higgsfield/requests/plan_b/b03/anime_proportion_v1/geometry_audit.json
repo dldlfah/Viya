@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "CC0_head_skin_UNAPPROVED": {
+      "changed_vertices": 4288,
+      "maximum_displacement_m": 0.017232750783580525,
+      "new_flipped_fan_triangles": 0,
+      "degenerate_fan_triangles": 0,
+      "nonfinite_coordinates": 0
+    },
+    "CC0_helper-l-eye_UNAPPROVED": {
+      "changed_vertices": 72,
+      "maximum_displacement_m": 0.01043207347336461,
+      "new_flipped_fan_triangles": 0,
+      "degenerate_fan_triangles": 0,
+      "nonfinite_coordinates": 0
+    },
+    "CC0_helper-r-eye_UNAPPROVED": {
+      "changed_vertices": 72,
+      "maximum_displacement_m": 0.01043207347336461,
+      "new_flipped_fan_triangles": 0,
+      "degenerate_fan_triangles": 0,
+      "nonfinite_coordinates": 0
+    }
+  },
+  "scope": "Control polygon fan checks only; not full subdivided contact/intersection/rig approval."
+}
