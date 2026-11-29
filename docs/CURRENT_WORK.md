@@ -4,11 +4,11 @@
 
 새 기획세션은 [기획세션 연계문서](PLANNING_SESSION_HANDOFF.md)를 읽고 실제 최신 HEAD와 현재 작업을 대조한다.
 
-## 플랜B B-03-02 — 비야 정면·양 측면·후면 참조 확보
+## 플랜B B-03-03 — 비야 두상·어깨 3D 초안 제작 및 검수
 
-프로듀서의 후속 ‘다음’을 B-03-01 정면 시안을 작업 기준으로 삼아 진행하라는 뜻으로 해석했다. 해당 정면과 방향별 원화를 참조해 양 측면과 후면을 각 한 장 제작했다. 정면 시안과 비교했을 때 양쪽 측면에서 한쪽 눈과 코·입·턱의 윤곽이 읽히며, 후면에 얼굴이 드러나지 않는다. 짙은 갈색 웨이브와 아이보리 칼라가 이어진다. 측면 간 턱끝의 각도와 옆머리 볼륨에 작은 차이가 있고 어깨 아래 머리 끝은 화면에 담기지 않았다. 첫 3D 두상 시험의 참조로 사용한다. [네 방향 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_turnaround_review.jpg) · [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/generation.json).
+B-03-02의 네 방향 이미지로 Tripo H3.1 초안 하나를 제작했다. Blender 4.3.2에서 정면, 양 사선, 양 측면, 후면, 55도 고각을 재질·단색 형상으로 각 한 번 렌더링했다. 코·입·턱의 옆선과 짙은 웨이브가 네 방향에서 이어진다. 정면 눈꺼풀·홍채는 원화보다 경계가 흐리고, 비대칭 앞머리가 55도 고각에서 한쪽 눈을 많이 가린다. 눈·머리카락·상부 복장이 한 흉상 메시 객체에 들어 있다. [재질·형상 비교판](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg) · [원출력 GLB](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_raw.glb).
 
-Higgsfield GPT Image 2.6 high·2k·4:5로 세 건 완료. 원출력 RGB PNG 1792×2240 세 장을 보존했다. 사전 견적과 실제 차감은 6크레딧이고 잔액은 295→289다. 다음은 B-03-03 Tripo H3.1로 두상 초안 한 개를 제작하고 네 방향의 코·턱·머리 형태를 대조하는 단계다. [이력 8.130](DEVELOPMENT_STATUS.md) · [다음](NEXT_TASK.md).
+48,648삼각형, 색상 텍스처 2048×2048 한 장. 작업 ID `c0f4a262-45ee-4d2a-9e07-17932813706f`, 1건 완료, 견적과 실차감 15크레딧, 잔액 289→274. 초안은 B-03-04 조형 작업의 검토 기준에 채택했다. 다음은 눈꺼풀과 안구 구조, 앞머리의 눈 가림, 머리카락과 얼굴 경계를 정리하는 작업이다. [생성·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/generation.json) · [이력 8.131](DEVELOPMENT_STATUS.md).
 
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 

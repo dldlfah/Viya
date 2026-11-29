@@ -1,0 +1,159 @@
+{
+  "date_kst": "2026-11-29",
+  "stage": "B-03-03",
+  "baseline_commit": "30d671caa22df8eb31865908f4c62bf5fac9779b",
+  "job_id": "c0f4a262-45ee-4d2a-9e07-17932813706f",
+  "status": "completed",
+  "submissions": 1,
+  "quoted": 15,
+  "credits": {
+    "before": 289,
+    "after": 274,
+    "observed_debit": 15
+  },
+  "input_view_convention": "Tripo [front,left,back,right]. Left/right refer to the character's sides; visible nose points to the same screen side when viewed from that side. The generated left/right render was checked against the profiles.",
+  "inputs": [
+    {
+      "slot": "front",
+      "name": "viya_neutral_front.png",
+      "sha256": "f60c53542dcf78b57fd9e8490c1ecf09a78e392d960f59257b01d3e764222e24",
+      "url": "https://raw.githubusercontent.com/dldlfah/Viya/30d671caa22df8eb31865908f4c62bf5fac9779b/tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png",
+      "media_id": "2389481f-49d4-4093-9d8e-9488167ae347"
+    },
+    {
+      "slot": "left",
+      "name": "turnaround/viya_profile_screen_left.png",
+      "sha256": "7b2d31c721c697ae1ebe2cf36c34e95d18d94459d7b7423341549bbd7d883605",
+      "url": "https://raw.githubusercontent.com/dldlfah/Viya/30d671caa22df8eb31865908f4c62bf5fac9779b/tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_profile_screen_left.png",
+      "media_id": "1baddb5e-4c4b-4305-a760-94312adf25fa"
+    },
+    {
+      "slot": "back",
+      "name": "turnaround/viya_back.png",
+      "sha256": "df117c30d6cf05eb916570eef6dbae525121d8bce8f7f8a8e8f27903063549c8",
+      "url": "https://raw.githubusercontent.com/dldlfah/Viya/30d671caa22df8eb31865908f4c62bf5fac9779b/tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_back.png",
+      "media_id": "0fc568f4-18ca-4097-bbfc-b8c2c08ab1a4"
+    },
+    {
+      "slot": "right",
+      "name": "turnaround/viya_profile_screen_right.png",
+      "sha256": "1ac0799735bbc529e473a66093c6d27cbae42905a3458b3296cfe794e8b917ed",
+      "url": "https://raw.githubusercontent.com/dldlfah/Viya/30d671caa22df8eb31865908f4c62bf5fac9779b/tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_profile_screen_right.png",
+      "media_id": "39bff42c-a7ba-4f3c-85ca-848bc543abd7"
+    }
+  ],
+  "settings": {
+    "model": "tripo_h3_1_multiview_to_3d",
+    "count": 1,
+    "prompt": "",
+    "texture": true,
+    "pbr": false,
+    "geometry_quality": "detailed",
+    "texture_quality": "standard",
+    "texture_alignment": "geometry",
+    "orientation": "align_image",
+    "auto_size": false,
+    "face_limit": 50000,
+    "quad": false
+  },
+  "review": {
+    "status": "WORKING_DRAFT_FOR_B03_04",
+    "camera_orientation": "Orthographic. Front at +X in the Blender import, yaw 90° from -Y. Render cameras alone are moved.",
+    "findings": [
+      "The front and two profiles retained a continuous nose, closed lips and a tapered jaw; silhouette and dark brown waves are recognizable across views.",
+      "The eye edges and irises are less distinct than the front drawing and the asymmetric forelock shades and occludes one eye, particularly from above.",
+      "The result is a single bust mesh with hair and pauldrons included. The exported GLB contains no separate eye, hair, apparel objects or skin."
+    ],
+    "next": "Use color and clay comparisons to refine eyelids, separate eyeballs where needed, increase forehead/eye clearance and organize face/hair structure before B-03-05."
+  },
+  "output": {
+    "format": "GLB 2.0",
+    "file": "viya_head_raw.glb",
+    "bytes": 2713760,
+    "sha256": "5dbd3bcbeb08ea957789eb06d63a62e87580e798a6034b013fdd9236b3cff4f5",
+    "mesh_count": 1,
+    "material_count": 1,
+    "image_count": 1,
+    "embedded_image_count": 1,
+    "skin_count": 0,
+    "animation_count": 0
+  },
+  "blender_inspection": {
+    "sha256": "5dbd3bcbeb08ea957789eb06d63a62e87580e798a6034b013fdd9236b3cff4f5",
+    "blender_version": "4.3.2",
+    "bounds_min": [
+      -0.37460067868232727,
+      -0.450977623462677,
+      -0.4892479181289673
+    ],
+    "bounds_max": [
+      0.37584733963012695,
+      0.4511842727661133,
+      0.4893798828125
+    ],
+    "front_yaw_from_blender_neg_y": 90.0,
+    "meshes": [
+      {
+        "name": "tripo_node_9132fbb8-d623-4b6c-bc88-059c5a0b50f1",
+        "vertices": 35415,
+        "faces": 48648,
+        "triangles": 48648,
+        "uv_layers": 1,
+        "materials": [
+          "tripo_material_9132fbb8-d623-4b6c-bc88-059c5a0b50f1"
+        ]
+      }
+    ],
+    "skins": 0,
+    "animations": 0,
+    "images": [
+      {
+        "name": "Color_9132fbb8-d623-4b6c-bc88-059c5a0b50f1",
+        "size": [
+          2048,
+          2048
+        ],
+        "packed": true
+      }
+    ],
+    "views_from_front": {
+      "front": [
+        0,
+        0
+      ],
+      "left_threequarter": [
+        45,
+        0
+      ],
+      "right_threequarter": [
+        -45,
+        0
+      ],
+      "left_profile": [
+        90,
+        0
+      ],
+      "right_profile": [
+        -90,
+        0
+      ],
+      "back": [
+        180,
+        0
+      ],
+      "high_55": [
+        0,
+        55
+      ]
+    },
+    "modes": [
+      "surface",
+      "clay"
+    ]
+  },
+  "comparison_image": {
+    "file": "viya_head_review.jpg",
+    "sha256": "5a6be05f76313279bfa2c209f2c00c05844c1f55a550612e6d3f79060d47532b",
+    "views": 14
+  }
+}

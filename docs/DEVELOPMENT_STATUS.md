@@ -2772,3 +2772,9 @@ PLAN_B_ART_RESTART.md에서 새 얼굴/헤어 기준 시안→동일인물 방�
 원격 `d6ab30315940e9b6c0c4c481b4c79bf68d223414`와 소스 해시를 확인했다. B-03-01 보고에 대한 사용자 ‘다음’을 정면 시안을 B-03-02의 작업 기준으로 사용하라는 뜻으로 해석했다. GPT Image 2.6의 입력은 새 정면 시안 한 장과 각 방향의 기존 원화 한 장이다. 양쪽 측면·후면에 한 건씩 제출했고 3건 완료했다. 각각 high·2k·4:5, PNG 1792×2240. 잔액 295→289로 6크레딧 차감 확인. [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/generation.json)에 설정·작업 ID·파일 해시를 담았다.
 
 정면 시안과 비교했을 때 양쪽 측면에서 한쪽 눈과 코·입·턱의 윤곽이 읽히며, 후면에 얼굴이 드러나지 않는다. 짙은 갈색 웨이브와 아이보리 칼라가 이어진다. 측면 간 턱끝의 각도와 옆머리 볼륨에 작은 차이가 있고 어깨 아래 머리 끝은 화면에 담기지 않았다. 첫 3D 두상 시험의 참조로 사용한다. [네 방향 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_turnaround_review.jpg). B-03-02 방향 자료 확보 완료, 다음은 B-03-03 두상 초안이다. 전체 완료 1/8.
+
+## 8.131. 플랜B B-03-03 — Tripo H3.1 두상 초안 (2026-11-29)
+
+원격 `30d671caa22df8eb31865908f4c62bf5fac9779b`와 네 방향 파일 해시를 대조했다. 슬롯은 front, left, back, right 순으로 배치했고 좌우는 비야 본인의 측면이다. Tripo H3.1 multiview · detailed 형상 · standard 텍스처 · geometry 정렬 · align_image · 목표 50,000면을 적용한 작업 `c0f4a262-45ee-4d2a-9e07-17932813706f` 완료. 사전 견적 15, 실제 잔액 289→274. [생성·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/generation.json)에 작업 설정과 입력·출력 해시를 기재했다.
+
+[원출력 GLB](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_raw.glb)은 GLB 2.0, 메시 객체 1개, 48,648삼각형, 내장 색상 텍스처 2048×2048 한 장이다. Blender 가져오기 뒤 정면이 +X를 향하는 것을 확인해 카메라를 맞췄다. 정면·양 사선·양 측면·후면·55도 고각을 재질·단색 형상으로 렌더링한 [재질·형상 비교판](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg)를 보존했다. 코·입·턱의 옆선과 짙은 웨이브가 네 방향에서 이어진다. 정면 눈꺼풀·홍채는 원화보다 경계가 흐리고, 비대칭 앞머리가 55도 고각에서 한쪽 눈을 많이 가린다. 눈·머리카락·상부 복장이 한 흉상 메시 객체에 들어 있다. B-03-04 조형 작업의 검토 기준으로 채택했다. 플랜B 전체 완료 1/8.
