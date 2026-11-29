@@ -353,3 +353,7 @@ B-03-01 결과 보고 뒤 프로듀서의 ‘다음’을 해당 정면으로 �
 ## 2026-11-29 — B-03-04 정면 인상 조형 검토
 
 프로듀서는 원화의 도도하고 성숙한 정면을 원한다. 윗눈꺼풀을 미세하게 낮추고 갈색 홍채·윗속눈썹 윤곽을 재질에서 강조했다. 코 돌출을 줄이고 볼과 턱끝을 작게 조정했으며 입술에 낮은 채도의 장밋빛을 더했다. 원화의 비대칭 눈높이·속눈썹 선과 차이가 남고, 55도에서 앞머리가 한쪽 눈을 가린다. 안구와 헤어는 기존 흉상 메시 안에 있다. [정면 전후 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_expression_review.jpg). B-03-04 진행, 얼굴 수용은 B-03-05.
+
+## 2026-11-29 — B-03-03 두상 조형 미통과
+
+프로듀서는 얼굴형 자체를 지적했다. Tripo 두상과 그 위에서 작업한 Blender 표정 수정본을 제작 후보에서 제외했다. 원출력과 비교판은 검수 이력으로 보존한다. 새 기본형을 확보하고 사선과 측면에서 윤곽·볼륨 검수를 진행한 뒤 표정·재질로 넘어간다. 얼굴 수용은 B-03-05에 기록한다. [원화 얼굴 비교판](../tools/higgsfield/requests/plan_b/b03/face_reference_v1/review/face_reference_board.png) · [초안 단색·재질 렌더](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg).

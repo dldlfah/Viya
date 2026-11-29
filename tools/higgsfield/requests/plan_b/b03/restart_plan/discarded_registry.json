@@ -134,6 +134,16 @@
       "except_paths": [
         "assets/characters/plan_b_viya/candidate_03/references"
       ]
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft",
+      "status": "REJECTED_FACE_SHAPE",
+      "scope": "Tripo H3.1 head draft; original GLB and renders retained for comparison"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression",
+      "status": "REJECTED_FACE_SHAPE",
+      "scope": "Expression edits based on the rejected head geometry; retained for review"
     }
   ],
   "retained_reference_images": [

@@ -4,11 +4,11 @@
 
 새 기획세션은 [기획세션 연계문서](PLANNING_SESSION_HANDOFF.md)를 읽고 실제 최신 HEAD와 현재 작업을 대조한다.
 
-## 플랜B B-03-04 — 비야 정면 표정 1차 조형
+## 플랜B B-03-03 — 두상 기본형 미통과, 재설계
 
-프로듀서의 요청에 따라 원화 정면의 도도하고 성숙한 시선을 기준으로 B-03-03 초안을 조형했다. 윗눈꺼풀을 미세하게 낮추고 갈색 홍채·윗속눈썹 윤곽을 재질에서 강조했다. 코 돌출을 줄이고 볼과 턱끝을 작게 조정했으며 입술에 낮은 채도의 장밋빛을 더했다. [정면 전후 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_expression_review.jpg) · [Blender 편집본](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_front_expression.blend).
+프로듀서는 현재 비야의 얼굴형 자체가 잘못됐다고 판정했다. 기획·아트가 앞선 피드백을 표정 문제로 해석해 눈매와 입매를 국소 보정한 판단을 되돌린다. 원화는 눈 아래 볼의 폭이 남아 하관으로 완만하게 이어진다. 초안의 단색 렌더에서는 볼에서 턱으로 이어지는 윤곽이 이르게 좁아지고, 사선에서 입 주변이 볼보다 앞으로 도드라진다. [원화 얼굴 비교판](../tools/higgsfield/requests/plan_b/b03/face_reference_v1/review/face_reference_board.png) · [초안 단색·재질 렌더](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg).
 
-7각도 전후 렌더와 Blender 저장 파일 재개방을 확인했다. 원화의 비대칭 눈높이·속눈썹 선과 차이가 남고, 55도에서 앞머리가 한쪽 눈을 가린다. 안구와 헤어는 기존 흉상 메시 안에 있다. 이번 유료 생성·차감 0. B-03-04 진행 중, 플랜B 전체 완료 1/8. [검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/inspection.json) · [다음](NEXT_TASK.md).
+Tripo 두상과 그 위에서 작업한 Blender 표정 수정본을 제작 후보에서 제외했다. 원출력과 비교판은 검수 이력으로 보존한다. 새 중립 두상을 단색으로 놓고 정면·양쪽 45도 사선·양측면에서 볼의 폭과 볼륨, 턱이 좁아지기 시작하는 위치, 코·입·턱끝의 깊이를 원화와 비교한다. 이 각도에서 한 인물로 읽히는 기본형을 확보한 뒤 눈매·재질·앞머리로 진행한다. 새 자산 생성·조형·유료 제출·차감은 이번 모두 0이다. B-03 진행, 플랜B 전체 완료 1/8. [다음](NEXT_TASK.md).
 
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 

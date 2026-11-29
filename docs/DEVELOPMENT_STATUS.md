@@ -2784,3 +2784,9 @@ PLAN_B_ART_RESTART.md에서 새 얼굴/헤어 기준 시안→동일인물 방�
 원화는 도도하고 섹시한데 초안이 날렵해 보인다는 프로듀서 의견에 맞춰 정면 눈과 입, 하관 조형을 먼저 진행했다. 윗눈꺼풀을 미세하게 낮추고 갈색 홍채·윗속눈썹 윤곽을 재질에서 강조했다. 코 돌출을 줄이고 볼과 턱끝을 작게 조정했으며 입술에 낮은 채도의 장밋빛을 더했다. [정면 전후 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_expression_review.jpg) · [Blender 편집본](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_front_expression.blend).
 
 원격 기준 `6a1bda15d08f2a3e7c0aca24c7a9200efa484bf3`. Blender 4.3.2에서 7각도 전후를 같은 카메라·조명으로 렌더링했다. 재개방 검사에서 Basis 정점·면 인덱스·UV가 원출력과 일치했으며 2048×2048 색상 텍스처가 포함됐다. 셰이프 키에서 1,254개 정점이 움직였고 전후 법선이 90도 넘게 꺾인 삼각형은 0개였다. 원화의 비대칭 눈높이·속눈썹 선과 차이가 남고, 55도에서 앞머리가 한쪽 눈을 가린다. 안구와 헤어는 기존 흉상 메시 안에 있다. B-03-04 진행 중, 전체 완료 1/8, 비용 0. [검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/inspection.json).
+
+## 8.133. 플랜B B-03-03 — 얼굴형 불합격과 표정 보정 중단 (2026-11-29)
+
+원격 `71773d4c46a36bfc2eebb22149d5b923e5199d7e`와 작업 트리를 대조했다. 프로듀서는 얼굴형 자체가 실패했다고 판정했다. 원화는 눈 아래 볼의 폭이 남아 하관으로 완만하게 이어진다. 초안의 단색 렌더에서는 볼에서 턱으로 이어지는 윤곽이 이르게 좁아지고, 사선에서 입 주변이 볼보다 앞으로 도드라진다. 앞선 B-03-04가 같은 Basis에 눈매와 입매를 보정한 방식이므로 해당 수정본도 제작 후보에서 제외했다. [원화 얼굴 비교판](../tools/higgsfield/requests/plan_b/b03/face_reference_v1/review/face_reference_board.png) · [초안 단색·재질 렌더](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg).
+
+원출력 GLB와 Blender 수정본, 원화 네 장과 B-03-01/02 비교 시안을 보존했다. 이번 새 모델·이미지 생성·유료 제출·실차감은 0이다. 얼굴 수용과 정식 게임 인계는 대기 중이다. 플랜B 전체 완료 1/8.
