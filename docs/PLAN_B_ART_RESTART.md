@@ -40,7 +40,9 @@ Tripo 두상과 표정 수정본에 이어 B-03-03 직접 조형 두상을 폐�
 - **VRoid Studio 편집기 실행은 별도다.** 공식 지원 환경은 Windows·macOS·iPad이며, 현재 Linux에서 확인한 범위는 Blender의 VRM 형상과 텍스처 가져오기 및 편집이다. [VRoid 공식 시작 안내](https://vroid.pixiv.help/hc/en-us/articles/4405597663385-Getting-Started-with-VRoid).
 - **샘플 출처.** [pixiv 샘플 모델과 이용 조건](https://vroid.pixiv.help/hc/en-us/articles/4402394424089-VRoidPreset-A-Z) · [AvatarSample_A 공개 사본](https://github.com/madjin/vrm-samples/blob/e16eb187100149a315ad92c3c9968f1d5baa6c7d/vroid/stable/AvatarSample_A.vrm). 파일 SHA-256 `b86b0b8a66d48911431d6f920a5211a974226f83aa672eca3f3dfade58ac346e`. 샘플은 로컬 시험에만 사용했다.
 
-**현재 판정** 원화 네 장의 기준과 조형 순서를 정리했다. 비야 제작에 쓸 수 있는 두상이나 조형 결과는 아직 확보되지 않았다. 첫 비야 작업은 2번을 통과한 제작 방식에서 얼굴·목 한 개를 만드는 단계다. 이번 새 비야 생성·차감 0.
+**후속 공개 두상 검수** 공개 원본 두 곳에서 실제 두상 세 개를 Blender로 열어 정면·양 사선·측면을 검수했다. longwaveblouse는 눈확·코·입의 면이 울퉁불퉁했고, bobcoat는 둥근 눈과 짧고 뾰족한 하관의 인상이 어려 보였다. Face Base Woman은 코·입의 실사형 돌출과 각진 볼이 원화와 멀었다. 세 두상 모두 제작 기반에서 제외했다. 현재 도구에서 열리지 않은 최신 Blender 원본은 제공된 glTF로 형상을 대조했다. [공개 두상 검수·전용 얼굴 조형 인계](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md).
+
+**현재 판정** 원화에 맞춘 전용 조형으로 진행할 첫 얼굴·목의 요구 사항을 고정했다. 비야 제작에 채택된 두상 원본은 대기 중이다. 새 비야 생성·차감 0.
 
 ## 4. B-03 세부 순서와 각 단계의 종료 조건
 
