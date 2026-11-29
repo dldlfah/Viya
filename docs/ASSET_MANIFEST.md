@@ -605,3 +605,5 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 - 다운로드 경로 보완. 채팅 다운로드 실패 보고에 따라 동일한 [ZIP 묶음](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/VIYA_neutral_bust_v1.zip)을 작업 브랜치에 보존했다. 4,161,174바이트, SHA-256 `50471e47a4280c83e3539b641d3b10b3d6ee48ed4c542c5704a1cdeb1878d8fb`. 원본 모델·영상·비교판·검수 JSON과 바이트 일치를 확인했다.
 
 - 2026-11-29 시각 검수 후 상태. 프로듀서의 이미지 불만족과 자체 비교에 따라 `neutral_bust_v1`은 진단용 미채택 시안이다. 원화 정체성/최종 얼굴 수용 전이며 모든 파일과 원본을 보존했다. 최신 판정은 개발현황 8.126과 NEXT를 따른다.
+
+- 2026-11-29 최종 상태 변경. 프로듀서 지시로 `neutral_bust_v1` 폐기 확정. 제작 후보·수정 기반·게임 납품 대상에서 제외하고 파일은 실패 이력으로 보존한다. 패킷 `validation.json`의 `art_decision.status`는 `DISCARDED_BY_PRODUCER`다.

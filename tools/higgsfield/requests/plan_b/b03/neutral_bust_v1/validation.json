@@ -96,5 +96,12 @@
     "original_crops": 1,
     "model_views": 8,
     "sha256": "202d5948550710efb90070a50ea728d73391caabdb191c631ef435057cf1f814"
+  },
+  "art_decision": {
+    "status": "DISCARDED_BY_PRODUCER",
+    "date_kst": "2026-11-29",
+    "scope": "neutral_bust_v1",
+    "instruction": "폐기해",
+    "use": "Historical failure record only; excluded from production candidate, edit base and game handoff"
   }
 }

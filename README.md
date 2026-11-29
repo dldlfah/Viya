@@ -1,6 +1,6 @@
 # Viya — 모바일 서바이버 게임
 
-**플랜B B-03 진행 중.** 프로듀서의 이미지 불만족과 원화 재대조에 따라 [중립 흉상 v1](tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/README.md)은 진단용 미채택 시안으로 기록했다. [다음 작업](docs/NEXT_TASK.md)은 비야의 중립 얼굴/헤어 기본형을 확보할 실제 제작 경로·입력/현재 비용 구체화다. 전신·공통 리그는 얼굴 수용 뒤에 제작한다. 전체 완료 1/8. [코스튬 교체 규격](docs/PLAN_B_COSTUME_CONTRACT.md).
+**플랜B B-03 진행 중.** 프로듀서의 이미지 불만족과 원화 재대조에 따라 [중립 흉상 v1](tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/README.md)은 프로듀서 지시로 폐기 확정했다. [다음 작업](docs/NEXT_TASK.md)은 비야의 중립 얼굴/헤어 기본형을 확보할 실제 제작 경로·입력/현재 비용 구체화다. 전신·공통 리그는 얼굴 수용 뒤에 제작한다. 전체 완료 1/8. [코스튬 교체 규격](docs/PLAN_B_COSTUME_CONTRACT.md).
 
 **기획세션 재개:** [기획세션 연계문서](docs/PLANNING_SESSION_HANDOFF.md)에서 결정/미결정·현재 챕터·다음 작업·외부 작업ID/비용·납품/연결/검증 상태를 확인한다. 새 기획세션마다 읽고 의미 있는 작업/사용자 결정 뒤 같은 문서를 갱신한다. 실제 최신 HEAD와CURRENT/NEXT를 함께 대조한다.
 
