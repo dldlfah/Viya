@@ -1,6 +1,6 @@
 # Viya — 모바일 서바이버 게임
 
-**플랜B 현재 제작 순서:** 저장된 새 얼굴을 이어 [코·입·턱 윤곽 보완본](tools/higgsfield/requests/plan_b/b03/profile_refinement_v1/README.md)을 만들었다. 원화 눈 크기/정면 배치·UV/원본과 부모를 유지한 가역적 수정이며 전체 얼굴 합격은 전이다. 다음은 입 주변의 잔여 면 전환과 눈꺼풀·안구 부피/양 사선 눈매 연결이다. 얼굴05 전 몸/리그로 건너뛰지 않는다. 게임·실기/최종 승인 전·완료1/8. [계획121절](docs/PLANNED_WORK.md).
+**플랜B 현재 제작 순서:** 저장 얼굴에서 [입 주변 면과 눈 깊이 연결](tools/higgsfield/requests/plan_b/b03/surface_refinement_v1/README.md)을 보완했다. 원화 눈 크기/모든X/Z·기존Basis/PROFILE키/원본·UV를 유지했고 새 상대키로 되돌릴 수 있다. 다음은 입 중앙/인중·코→상순/눈매·원화색 경계의 전체 얼굴 대조·보완이다. 얼굴 자체 검수/05 수용 전·몸/리그/게임·실기/최종 승인 전·완료1/8. [계획122절](docs/PLANNED_WORK.md).
 
 **기획세션 재개:** [기획세션 연계문서](docs/PLANNING_SESSION_HANDOFF.md)에서 결정/미결정·현재 챕터·다음 작업·외부 작업ID/비용·납품/연결/검증 상태를 확인한다. 새 기획세션마다 읽고 의미 있는 작업/사용자 결정 뒤 같은 문서를 갱신한다. 실제 최신 HEAD와CURRENT/NEXT를 함께 대조한다.
 

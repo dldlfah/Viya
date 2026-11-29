@@ -1,0 +1,37 @@
+{
+  "input_sha256": "caa48b59956e6b20180e89e8fddc7f87e9bccd8cfac7aa06202aaca39773bab9",
+  "shape_key": "SURFACE_Eyes_Mouth_UNAPPROVED",
+  "mouth_patch": {
+    "fade_in_z_m": [0.047, 0.061],
+    "fade_out_z_m": [0.106, 0.122],
+    "fade_out_abs_x_m": [0.029, 0.049],
+    "base_center_y_by_z_m": [[0.027,-0.0645],[0.035,-0.0685],[0.048,-0.0695],[0.060,-0.0710],[0.073,-0.0717],[0.085,-0.0718],[0.105,-0.0740],[0.125,-0.0740],[0.145,-0.0710]],
+    "base_depth_x_sigma_m": 0.040,
+    "nose_center_xz_m": [0.001, 0.0875],
+    "nose_depth_m": 0.012,
+    "nose_sigma_xz_m": [0.0075, 0.009],
+    "bridge_depth_m": 0.0013,
+    "bridge_center_z_m": 0.105,
+    "bridge_sigma_xz_m": [0.0065, 0.012],
+    "mouth_seam_depth_m": 0.00012,
+    "mouth_seam_sigma_z_m": 0.0007,
+    "lower_lip_depth_m": 0.00030,
+    "lower_lip_offset_z_m": -0.0016,
+    "lower_lip_sigma_z_m": 0.0012,
+    "corner_fade_m": 0.004
+  },
+  "eyes": {
+    "tangent_slope_abs_dy_dx": 0.55,
+    "tangent_curvature_per_m": 3.0,
+    "tangent_blend": 0.65,
+    "skin_outer_fade_m": 0.007,
+    "upper_rim_depth_m": 0.00035,
+    "upper_rim_sigma_m": 0.0010,
+    "lower_rim_depth_m": 0.00008,
+    "lower_rim_sigma_m": 0.0008,
+    "inner_boundary_recess_m": 0.00045,
+    "cap_bulge_m": 0.0015,
+    "cap_bulge_sigma_m": 0.0025
+  },
+  "scope": "Authored anime surface study. Keep every X/Z coordinate, source pixels, UV, source mask, topology and existing keys. No independent eyeballs or facial rig. Model meters are authoring units, not calibrated source anatomy."
+}

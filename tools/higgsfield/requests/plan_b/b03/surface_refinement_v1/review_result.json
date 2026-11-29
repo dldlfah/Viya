@@ -1,0 +1,23 @@
+{
+  "status": "MOUTH_EYE_SURFACE_REFINEMENT_WIP",
+  "input_and_four_reference_hashes_unchanged": true,
+  "reopened_decoded_rgba_identical": true,
+  "all_xz_and_source_uv_attributes_unchanged": true,
+  "original_basis_and_profile_key_unchanged": true,
+  "new_relative_key_default": 1,
+  "visual_findings": [
+    "The horizontal mouth-area highlight bands are reduced in neutral clay; the old centralized depth and doubled lip-ridge pattern are replaced locally by one continuous nose/mouth skin patch.",
+    "The existing eye openings retain all frontal X/Z coordinates. Skin rims and inner caps have a gentler depth transition and less exaggerated ring/bulge.",
+    "Original source pixels, mask, UV, topology and existing keys stay unchanged. No new painted face, realistic eye shrink or lighting change is used.",
+    "Small mouth-center/philtrum transitions and the nose/upper-lip silhouette still need whole-face review.",
+    "Partial brows/upper-crease projections, source occlusion/color-mask boundaries and lower-face/neck transition remain incomplete. The source drawings are not calibrated orthographic views.",
+    "Independent eyeballs, eyelid deformation/face rig, hair/body/weapon and producer acceptance are absent."
+  ],
+  "next": "Compare the entire face as one head: mouth-center/philtrum and profile, eye expression and source color-mask boundaries in front/both obliques/profiles/55deg. Refine the actual remaining defects before face05; keep size/layout and existing keys reversible.",
+  "paid_submissions": 0,
+  "spent_credits": 0,
+  "full_face_visual_pass": false,
+  "producer_acceptance": false,
+  "game_integration": false,
+  "scope": "Evaluated mesh, boundary wall gap and persistence checks; not full self-intersection, skinning, game/device performance or source-likeness approval."
+}

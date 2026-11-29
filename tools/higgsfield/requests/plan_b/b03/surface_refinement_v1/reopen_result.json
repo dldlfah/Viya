@@ -1,0 +1,9 @@
+{
+  "model_sha256": "c0286c24ad4f5237d5f2bd9a6a219719c7e8dd960f273aa138b79ba5c0a57ee5",
+  "basis_and_original_profile_key_equal": true,
+  "new_key_and_evaluated_positions_equal": true,
+  "source_uv_attributes_topology_transforms_equal": true,
+  "external_blend_dependencies": 0,
+  "armatures": 0,
+  "face_visual_pass": false
+}

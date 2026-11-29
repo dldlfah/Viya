@@ -1,0 +1,213 @@
+{
+  "input_sha256": "caa48b59956e6b20180e89e8fddc7f87e9bccd8cfac7aa06202aaca39773bab9",
+  "model_sha256": "c0286c24ad4f5237d5f2bd9a6a219719c7e8dd960f273aa138b79ba5c0a57ee5",
+  "persistent_fingerprint": {
+    "objects": {
+      "VIYA_anime_head_REBUILD_UNAPPROVED": {
+        "basis_coordinates": "de19438dd3587adc158c04dadc4146cb86f3a7bde461ae5f4ede4ceb6aa3c978",
+        "topology": "a33b05bafa09fbbf47ca262fd15ff39fb18fbb2cf2f79ef6772eeee82992eac3",
+        "uv_layers": {
+          "VIYA_whole_source_registration": "1c0b799653a28ad5cf812147f37af14297d3d5c1d5a799bb0289acfab64e53c8"
+        },
+        "color_attributes": {
+          "SourceBlend": "969b4d849f7fb8ea18686d57d253c9a27ddca44cdeeb08c6f1f483536d975f7c"
+        },
+        "material_slots": [
+          "VIYA_source_registered_color_UNAPPROVED"
+        ],
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "modifiers": []
+      },
+      "L_ear_context_UNAPPROVED": {
+        "basis_coordinates": "7f44d4419e67adbad86ccb910bc85bd0184719773f4b014780b13f714002c927",
+        "topology": "6719d9a147b5dcbc1d02a74fcb42c77852dbd026add67ed2bf8d521d1a31a1ca",
+        "uv_layers": {
+          "UVMap": "2d797b47c9a6e9aa6a9c19bc7e15ecc4fb3c2daec1977f7ec96aab942d3c901a"
+        },
+        "color_attributes": {},
+        "material_slots": [
+          "Source_palette_underpaint_context"
+        ],
+        "location": [
+          -0.07599999755620956,
+          0.0020000000949949026,
+          0.1120000034570694
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.006000000052154064,
+          0.008999999612569809,
+          0.017000000923871994
+        ],
+        "modifiers": []
+      },
+      "R_ear_context_UNAPPROVED": {
+        "basis_coordinates": "7f44d4419e67adbad86ccb910bc85bd0184719773f4b014780b13f714002c927",
+        "topology": "bda4dea14dec105b9ed1887c3c3a5f428b5e06bc18504fff68784279edbb768e",
+        "uv_layers": {
+          "UVMap": "a99e98c18a4f62013dfc098fe063af1d3f7583c7cacda9bf71368d15cd7aed3e"
+        },
+        "color_attributes": {},
+        "material_slots": [
+          "Source_palette_underpaint_context"
+        ],
+        "location": [
+          0.07599999755620956,
+          0.0020000000949949026,
+          0.1120000034570694
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          0.006000000052154064,
+          0.008999999612569809,
+          0.017000000923871994
+        ],
+        "modifiers": []
+      },
+      "Neck_context_UNAPPROVED": {
+        "basis_coordinates": "193b1b69d92ce53d77a2c5f590c74759726b4c6c32d7c600266553263d8a2ea7",
+        "topology": "720c79e58751297f655c64be40238bb5db14ff435541d20b2c27f5d5f89ea7e8",
+        "uv_layers": {
+          "UVMap": "d149f70ab142f49a4a28130ce4b55afbb9d6545c8e5f11618999b02f12e4d35a"
+        },
+        "color_attributes": {},
+        "material_slots": [
+          "Source_palette_underpaint_context"
+        ],
+        "location": [
+          0.0,
+          0.014000000432133675,
+          0.02500000037252903
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "modifiers": []
+      }
+    },
+    "images": {
+      "front.png": "28131fc01dbff28b3a5475ee2f73fcb37e5f9d7e81ab26477e9a1ce092b2b11b",
+      "source_skin_mask.png": "d0128819b264daf815ff97a2db87feb6a1978046152c8f666649e113fca37b63"
+    }
+  },
+  "original_keys": {
+    "Basis": {
+      "coordinates": "de19438dd3587adc158c04dadc4146cb86f3a7bde461ae5f4ede4ceb6aa3c978",
+      "value": 0.0,
+      "relative_key": "Basis"
+    },
+    "PROFILE_HeadCage_UNAPPROVED": {
+      "coordinates": "7a4b6827a63a28b027cd21a10bdc4b71785ceeb9ff322ef6dd54397066fa3d85",
+      "value": 1.0,
+      "relative_key": "Basis"
+    }
+  },
+  "evaluated_audit": {
+    "VIYA_anime_head_REBUILD_UNAPPROVED": {
+      "vertices": 17213,
+      "faces": 34339,
+      "evaluated_coordinates": "aaf280f105aa6ac1bf5afd3364b45cf833ca8cf539a88270a4bcc8ff03912b19",
+      "topology": "a33b05bafa09fbbf47ca262fd15ff39fb18fbb2cf2f79ef6772eeee82992eac3",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_faces": 0,
+      "nonfinite": 0
+    },
+    "L_ear_context_UNAPPROVED": {
+      "vertices": 362,
+      "faces": 384,
+      "evaluated_coordinates": "7f44d4419e67adbad86ccb910bc85bd0184719773f4b014780b13f714002c927",
+      "topology": "6719d9a147b5dcbc1d02a74fcb42c77852dbd026add67ed2bf8d521d1a31a1ca",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_faces": 0,
+      "nonfinite": 0
+    },
+    "R_ear_context_UNAPPROVED": {
+      "vertices": 362,
+      "faces": 384,
+      "evaluated_coordinates": "7f44d4419e67adbad86ccb910bc85bd0184719773f4b014780b13f714002c927",
+      "topology": "bda4dea14dec105b9ed1887c3c3a5f428b5e06bc18504fff68784279edbb768e",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_faces": 0,
+      "nonfinite": 0
+    },
+    "Neck_context_UNAPPROVED": {
+      "vertices": 96,
+      "faces": 50,
+      "evaluated_coordinates": "193b1b69d92ce53d77a2c5f590c74759726b4c6c32d7c600266553263d8a2ea7",
+      "topology": "720c79e58751297f655c64be40238bb5db14ff435541d20b2c27f5d5f89ea7e8",
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "zero_area_faces": 0,
+      "nonfinite": 0
+    }
+  },
+  "new_key": {
+    "coordinates": "2ee9817aa7faaf8f448cf67aea7832c6e0bf94844e221ab2b48a775b84361d92",
+    "value": 1.0,
+    "relative_key": "PROFILE_HeadCage_UNAPPROVED"
+  },
+  "new_key_relative_to": "PROFILE_HeadCage_UNAPPROVED",
+  "changed_vertices": 4180,
+  "region_counts": {
+    "mouth_nose_skin": 3524,
+    "screen_left_ocular_cap": 247,
+    "screen_left_skin_lid": 465,
+    "screen_right_ocular_cap": 261,
+    "screen_right_skin_lid": 497
+  },
+  "max_depth_change_m": 0.00362135831884014,
+  "all_xz_unchanged": true,
+  "rim_pairs": 83,
+  "minimum_inner_wall_gap_m": 0.0005299970507621765,
+  "mouth_patch_diagnostic": {
+    "before": {
+      "mean_abs_second_difference_m": 0.00020812911536218214,
+      "p95_abs_second_difference_m": 0.0006048688860290918,
+      "samples": 656,
+      "z_step_m": 0.001
+    },
+    "after": {
+      "mean_abs_second_difference_m": 4.6536128558695376e-05,
+      "p95_abs_second_difference_m": 0.000203048702260622,
+      "samples": 656,
+      "z_step_m": 0.001
+    }
+  },
+  "paid_submissions": 0,
+  "spent_credits": 0,
+  "full_face_visual_pass": false,
+  "producer_acceptance": false,
+  "game_integration": false
+}
