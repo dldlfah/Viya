@@ -1,0 +1,182 @@
+{
+  "date_kst": "2026-11-29",
+  "purpose": "Planning preflight only",
+  "account_credits": 297,
+  "image_request": {
+    "model": "gpt_image_2_6",
+    "prompt": "Create one high-resolution character-design portrait of the exact adult VIYA in reference 1. Preserve her mature anime identity, horizontally elongated expressive large eyes with deep brown irises and substantial tapered upper lashes, the short simplified nose, refined narrow jaw and small relaxed mouth, and long dark-brown wavy hair. The first reference is the identity, palette and painterly dark-fantasy anime-style authority. Reference 2 is only a cross-check of the forehead, nose, lips and chin silhouette. Reconcile it into the same person without copying the different angle, clothing interpretation or expression. Show her upright, level head in a straight-on FRONT view with neutral relaxed brows, calm forward gaze and gently closed lips. Preserve the original anime exaggeration while removing the posed downturned mouth and head tilt. Frame the full crown, head, hair around the cheeks and upper shoulders with clear margins. Keep the forehead-to-temple transition, cheek opening and irregular broad waves graceful and consistent with VIYA. Keep the existing ivory neckline, dark collar and restrained gold details only where the original is visible. Use the original painterly color shapes, intentional tapered linework and subdued stylized facial shading on a plain light warm-gray background. One centered person, one view, no text or panels. No photorealistic anatomical normalization, plastic doll rendering, round surprised eyes, prominent bulbous nose, cylindrical tube hair, new costume or heavy jewelry. This is the neutral identity reference for a future coherent 3D character.",
+    "medias": [
+      {
+        "role": "image",
+        "value": "https://raw.githubusercontent.com/dldlfah/Viya/8d6b7eee4e822bf60e043ed69bfa07581cba22fb/assets/characters/plan_b_viya/candidate_03/references/front.png"
+      },
+      {
+        "role": "image",
+        "value": "https://raw.githubusercontent.com/dldlfah/Viya/8d6b7eee4e822bf60e043ed69bfa07581cba22fb/assets/characters/plan_b_viya/candidate_03/references/screen_right_profile.png"
+      }
+    ],
+    "quality": "high",
+    "resolution": "2k",
+    "aspect_ratio": "4:5",
+    "background": "opaque",
+    "output_format": "png",
+    "count": 1,
+    "batch_size": 1
+  },
+  "image_quote": {
+    "cost": {
+      "credits": 2,
+      "credits_exact": 2
+    },
+    "quote_ref": "quote:5_m391ywfHXvecEPkffs_A",
+    "submitted_jobs": 0
+  },
+  "head_3d_model": {
+    "id": "tripo_h3_1_multiview_to_3d",
+    "name": "Tripo H3.1 Multiview to 3D",
+    "provider_name": "Tripo",
+    "description": "Generate a Tripo H3.1 GLB model from 2 to 4 ordered views",
+    "output_type": "3d",
+    "parameters": [
+      {
+        "name": "face_limit",
+        "required": "optional",
+        "type": "number",
+        "description": "Target number of mesh faces. Leave unset for adaptive geometry. Whole number.",
+        "min": 1000,
+        "max": 2000000,
+        "nullable": true
+      },
+      {
+        "name": "texture",
+        "required": "optional",
+        "type": "bool",
+        "description": "Generate textures for the model.",
+        "default": true
+      },
+      {
+        "name": "pbr",
+        "required": "optional",
+        "type": "bool",
+        "description": "Generate PBR materials. Enabling PBR also enables textures.",
+        "default": true
+      },
+      {
+        "name": "texture_seed",
+        "required": "optional",
+        "type": "number",
+        "description": "Random seed for texture generation. Whole number.",
+        "nullable": true
+      },
+      {
+        "name": "texture_quality",
+        "required": "optional",
+        "type": "string",
+        "description": "Texture detail level.",
+        "options": [
+          "standard",
+          "detailed"
+        ],
+        "default": "standard"
+      },
+      {
+        "name": "geometry_quality",
+        "required": "optional",
+        "type": "string",
+        "description": "Geometry detail level.",
+        "options": [
+          "standard",
+          "detailed"
+        ],
+        "default": "standard"
+      },
+      {
+        "name": "quad",
+        "required": "optional",
+        "type": "bool",
+        "description": "Generate a quad mesh.",
+        "default": false
+      },
+      {
+        "name": "texture_alignment",
+        "required": "optional",
+        "type": "string",
+        "description": "Align textures to the source image or generated geometry.",
+        "options": [
+          "original_image",
+          "geometry"
+        ],
+        "default": "original_image"
+      },
+      {
+        "name": "auto_size",
+        "required": "optional",
+        "type": "bool",
+        "description": "Scale the model to real-world dimensions.",
+        "default": false
+      },
+      {
+        "name": "orientation",
+        "required": "optional",
+        "type": "string",
+        "description": "Keep the default orientation or align it to the source image.",
+        "options": [
+          "default",
+          "align_image"
+        ],
+        "default": "default"
+      }
+    ],
+    "medias": [
+      {
+        "name": "medias",
+        "type": "image",
+        "roles": [
+          "image_references"
+        ],
+        "description": "Media roles: image_references — 2-4 views ordered as front, left, back, right. (array, max 4)"
+      }
+    ],
+    "aspect_ratios": [],
+    "tags": [
+      "3d",
+      "mesh",
+      "glb",
+      "image-to-3d",
+      "multiview",
+      "textured",
+      "pbr"
+    ],
+    "free_gens": [
+      {
+        "job_set_types": [
+          "ai_influencer_motion_control",
+          "ai_influencer_replace_object",
+          "hf_mult_motion_control",
+          "hf_mult_replace_object"
+        ],
+        "remaining": 0,
+        "parameters": {
+          "resolution": [
+            "480p",
+            "720p"
+          ]
+        },
+        "max_duration": 30
+      },
+      {
+        "job_set_types": [
+          "ai_influencer_sheet"
+        ],
+        "remaining": 5,
+        "parameters": {},
+        "max_duration": null
+      }
+    ]
+  },
+  "head_3d_quote": null,
+  "head_3d_quote_status": "Requires accepted consistent new view references; catalog lookup only",
+  "generation_jobs_submitted": 0,
+  "actual_cost": 0,
+  "allocation_status": "No new paid generation allocated by this planning turn"
+}

@@ -1,0 +1,163 @@
+{
+  "date_kst": "2026-11-29",
+  "producer_instruction": "기존 전부 폐기해 . 새롭게 다시 만들어야대. 계획을 제대로 잡아",
+  "baseline_commit": "8d6b7eee4e822bf60e043ed69bfa07581cba22fb",
+  "status": "ALL_EXISTING_PLAN_B_VIYA_3D_CANDIDATES_DISCARDED",
+  "interpretation": "Existing VIYA 3D candidates and derivatives across Plan B. Existing live 2D assets and opt-in technology probe are outside this art scope.",
+  "rejected_roots": [
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/anime_face_rebuild_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/anime_proportion_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/candidate_01",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/candidate_02",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/candidate_03",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/eye_refinement_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/eye_surface_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/eye_surface_v2",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/face_edit_trial_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/face_gate_review_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/face_surface_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/face_surface_v2",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/face_surface_v3",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/face_surface_v4",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/head_refinement_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/head_refinement_v2",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/head_refinement_v3",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/head_shape_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/lip_chin_refinement_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/neutral_bust_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/profile_refinement_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/surface_refinement_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA generated candidates, shape/UV/material edits, reconstructions and trials; historical evidence retained"
+    },
+    {
+      "path": "assets/characters/plan_b_viya/candidate_01",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA 3D candidate/model/derived reviews",
+      "except_paths": []
+    },
+    {
+      "path": "assets/characters/plan_b_viya/candidate_02",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA 3D candidate/model/derived reviews",
+      "except_paths": []
+    },
+    {
+      "path": "assets/characters/plan_b_viya/candidate_03",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Existing VIYA 3D candidate/model/derived reviews",
+      "except_paths": [
+        "assets/characters/plan_b_viya/candidate_03/references"
+      ]
+    }
+  ],
+  "retained_reference_images": [
+    {
+      "path": "assets/characters/plan_b_viya/candidate_03/references/back.png",
+      "sha256": "38f52e780b9c1fa91fce35534a1e649dbf562aa1365e6aee9c26ed0034ee82ff",
+      "role": "User-supplied artwork; retained identity/design reference, not discarded model"
+    },
+    {
+      "path": "assets/characters/plan_b_viya/candidate_03/references/front.png",
+      "sha256": "28131fc01dbff28b3a5475ee2f73fcb37e5f9d7e81ab26477e9a1ce092b2b11b",
+      "role": "User-supplied artwork; retained identity/design reference, not discarded model"
+    },
+    {
+      "path": "assets/characters/plan_b_viya/candidate_03/references/screen_left_profile.png",
+      "sha256": "f0d229c4ca6c8a1f51bfe6a1dfc921195b1943e6d61f8a1c919aca2d152819df",
+      "role": "User-supplied artwork; retained identity/design reference, not discarded model"
+    },
+    {
+      "path": "assets/characters/plan_b_viya/candidate_03/references/screen_right_profile.png",
+      "sha256": "f786e9c4c8001418348822fbcc138e4ee97b08844205ae8c0610c55c19a988be",
+      "role": "User-supplied artwork; retained identity/design reference, not discarded model"
+    }
+  ],
+  "active_new_3d_candidate": null,
+  "historical_file_policy": "Retain past files and Git history as failure evidence. Exclude from future generation inputs, modeling/edit bases and production delivery."
+}
