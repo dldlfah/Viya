@@ -1,6 +1,6 @@
 # Viya — 모바일 서바이버 게임
 
-**플랜B B-03 재제작 준비.** 기존 비야3D 후보·수정/재구성본 전체를 폐기 확정했다. [새 제작 계획](docs/PLAN_B_ART_RESTART.md)은 고해상도 얼굴/헤어 기준 시안1장→같은 인물의 방향 자료→3D 머리/외형 수용→전신·분리 의상/공통 리그→게임 인계 순서다. 첫 시안 실제 견적2크레딧·이번 제출/차감0·전체1/8. [다음](docs/NEXT_TASK.md) · [폐기 원장](tools/higgsfield/requests/plan_b/b03/restart_plan/discarded_registry.json).
+**플랜B B-03-01 기준 시안 제작.** [새 정면 얼굴·헤어 시안](tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png) 1장과 제작 기록을 보존했다. 실제 차감은 2크레딧이다. 프로듀서가 기준 시안을 수용한 뒤 같은 인물의 방향 자료를 제작한다. 전체 완료 1/8. [재제작 계획](docs/PLAN_B_ART_RESTART.md) · [현재 작업](docs/CURRENT_WORK.md).
 
 **기획세션 재개:** [기획세션 연계문서](docs/PLANNING_SESSION_HANDOFF.md)에서 결정/미결정·현재 챕터·다음 작업·외부 작업ID/비용·납품/연결/검증 상태를 확인한다. 새 기획세션마다 읽고 의미 있는 작업/사용자 결정 뒤 같은 문서를 갱신한다. 실제 최신 HEAD와CURRENT/NEXT를 함께 대조한다.
 

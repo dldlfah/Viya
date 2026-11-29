@@ -1,0 +1,66 @@
+{
+  "date_kst": "2026-11-29",
+  "stage": "B-03-01",
+  "model": "gpt_image_2_6",
+  "job_id": "7e41e4e8-6e5e-41a5-9b61-0ad3bfed4bc9",
+  "job_status": "completed",
+  "submission_count": 1,
+  "preflight": {
+    "quote_ref": "quote:9LB3nSfGaQhMAKoqpdjAWw",
+    "credits_exact": 2
+  },
+  "credits": {
+    "before": 297,
+    "after": 295,
+    "observed_debit": 2
+  },
+  "inputs": [
+    {
+      "role": "front_identity",
+      "sha256": "28131fc01dbff28b3a5475ee2f73fcb37e5f9d7e81ab26477e9a1ce092b2b11b",
+      "media_id": "c8b03036-58b4-43ef-bd0d-a5951141a1f3"
+    },
+    {
+      "role": "right_facing_profile_shape",
+      "sha256": "f786e9c4c8001418348822fbcc138e4ee97b08844205ae8c0610c55c19a988be",
+      "media_id": "32f61f16-234b-4b17-83f1-1bab0838a29f"
+    }
+  ],
+  "settings": {
+    "prompt": "Create one high-resolution character-design portrait of the exact adult VIYA in reference 1. Preserve her mature anime identity, horizontally elongated expressive large eyes with deep brown irises and substantial tapered upper lashes, the short simplified nose, refined narrow jaw and small relaxed mouth, and long dark-brown wavy hair. The first reference is the identity, palette and painterly dark-fantasy anime-style authority. Reference 2 is only a cross-check of the forehead, nose, lips and chin silhouette. Reconcile it into the same person without copying the different angle, clothing interpretation or expression. Show her upright, level head in a straight-on FRONT view with neutral relaxed brows, calm forward gaze and gently closed lips. Preserve the original anime exaggeration while removing the posed downturned mouth and head tilt. Frame the full crown, head, hair around the cheeks and upper shoulders with clear margins. Keep the forehead-to-temple transition, cheek opening and irregular broad waves graceful and consistent with VIYA. Keep the existing ivory neckline, dark collar and restrained gold details only where the original is visible. Use the original painterly color shapes, intentional tapered linework and subdued stylized facial shading on a plain light warm-gray background. One centered person, one view, no text or panels. No photorealistic anatomical normalization, plastic doll rendering, round surprised eyes, prominent bulbous nose, cylindrical tube hair, new costume or heavy jewelry. This is the neutral identity reference for a future coherent 3D character.",
+    "aspect_ratio": "4:5",
+    "reference_images": [
+      "c8b03036-58b4-43ef-bd0d-a5951141a1f3",
+      "32f61f16-234b-4b17-83f1-1bab0838a29f"
+    ],
+    "quality": "high",
+    "resolution": "2k",
+    "background": "opaque",
+    "output_format": "png",
+    "batch_size": 1
+  },
+  "output": {
+    "path": "viya_neutral_front.png",
+    "bytes": 5669717,
+    "width": 1792,
+    "height": 2240,
+    "format": "PNG",
+    "color_mode": "RGB",
+    "sha256": "f60c53542dcf78b57fd9e8490c1ecf09a78e392d960f59257b01d3e764222e24",
+    "preservation": "Unmodified returned PNG"
+  },
+  "review": {
+    "status": "PRODUCER_REVIEW_PENDING",
+    "checked": [
+      "Front-facing gaze and level head",
+      "Continuous expression and silhouette of both eyes, eyelids, lips and jaw",
+      "Dark brown waves and asymmetrical fringe",
+      "Painted style and visible full crown"
+    ],
+    "limitations": [
+      "Outer hair and pauldrons extend past left, right and lower frame edges",
+      "Front hair crosses the screen-left brow",
+      "Head-only reference candidate, profile continuity needs B-03-02"
+    ]
+  }
+}

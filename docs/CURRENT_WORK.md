@@ -4,13 +4,11 @@
 
 새 기획세션은 [기획세션 연계문서](PLANNING_SESSION_HANDOFF.md)를 읽고 실제 최신 HEAD와 현재 작업을 대조한다.
 
-## 플랜B B-03 — 기존 3D 후보/파생본 전체 폐기와 새 제작 계획
+## 플랜B B-03-01 — 중립 얼굴·헤어 시안 제작, 프로듀서 수용 대기
 
-프로듀서가 기존 결과 전부 폐기와 새 제작 계획을 요구했다. 플랜B의 비야 후보01~03·모든 얼굴/눈/입/두상/UV/비례 수정·재구성·중립 흉상과 파생 시안 전체를 폐기 확정했다. [폐기 원장](../tools/higgsfield/requests/plan_b/b03/restart_plan/discarded_registry.json)의 범위에 따라 실패 이력으로 보존하고 제작/생성 입력·조형 기반·납품에서 제외한다.
+Higgsfield GPT Image 2.6으로 새 정면 시안 한 장을 제작했다. 원화 정면으로 얼굴과 화풍을, 화면 오른쪽을 보는 측면으로 코·입·턱의 윤곽을 참고했다. 길게 뻗는 윗눈선, 짙은 갈색 웨이브와 비대칭 앞머리를 확인했다. 눈과 턱은 정면에서 읽히며 바깥쪽 머리와 어깨 장식은 프레임 밖까지 이어진다. [정면 시안](../tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png) · [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/portrait_generation.json).
 
-[새 제작 계획](PLAN_B_ART_RESTART.md)에 따라 B-03-01 고해상도 정면 얼굴/헤어 기준 시안1장부터 시작한다. 정체성을 수용한 뒤 같은 인물의 방향 자료→Tripo H3.1 머리→형태/작화 재질→얼굴 수용→전신/기본복/총기→리그/코스튬 호환→Godot 임포트로 진행한다. 첫 시안은 준비/견적 단계이며 새 이미지/모델은 아직 없다.
-
-현재 실제 계정 잔액297, 첫 시안1장 사전 견적2크레딧. 입력/옵션은 [조회 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/preflight.json)에 있다. 이번 유료 제출·실차감0, 전체1/8/B-03 재제작 준비. 원화4장·현재2D36클립363/기술 시범·전투/저장 기준을 보존했다. [이력8.128](DEVELOPMENT_STATUS.md) · [계획128](PLANNED_WORK.md) · [다음](NEXT_TASK.md).
+원출력 PNG 1792×2240. 작업 ID `7e41e4e8-6e5e-41a5-9b61-0ad3bfed4bc9` 완료. 한 건 제출, 잔액 297→295로 2크레딧 차감 확인. 프로듀서 기준 시안 수용 뒤 B-03-02에서 같은 인물의 방향 자료를 만든다. 플랜B 전체 완료 1/8. [이력 8.129](DEVELOPMENT_STATUS.md) · [계획 129](PLANNED_WORK.md) · [다음](NEXT_TASK.md).
 
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 

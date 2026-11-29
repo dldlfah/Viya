@@ -612,3 +612,8 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 
 - [폐기 원장](../tools/higgsfield/requests/plan_b/b03/restart_plan/discarded_registry.json)은 기존 후보/편집/재구성 시안의 경로와 원화4장 예외·해시를 기록한다. 각 기존 패킷/후보 README에도 폐기 상태를 표시했다. 실패 이력은 현재 생성 입력·조형 기반·납품에서 제외한다.
 - [새 계획](PLAN_B_ART_RESTART.md)과 [첫 시안 사전 조회](../tools/higgsfield/requests/plan_b/b03/restart_plan/preflight.json)에 실제 지원·원래 정면/측면 입력·프롬프트/옵션·잔액297/견적2를 기록했다. 새 자산 생성과 제출/차감은0이며 이 자료는 새 캐릭터 모델 납품이 아니다.
+
+## 플랜B B-03-01 — 정면 얼굴·헤어 시안 (2026-11-29)
+
+- [정면 시안](../tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png). 원출력 RGB PNG 1792×2240, 5,669,717바이트. SHA-256 `f60c53542dcf78b57fd9e8490c1ecf09a78e392d960f59257b01d3e764222e24`.
+- [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/portrait_generation.json)에 사용 참조·옵션·완료 작업 ID 및 잔액 297→295로 확인한 2크레딧 차감을 기록했다. 프로듀서 기준 시안 수용 대기.

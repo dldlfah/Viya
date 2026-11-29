@@ -2760,3 +2760,9 @@ Godot 공식 문서에서 동일Skeleton3D의 다중MeshInstance3D/별도Skin과
 PLAN_B_ART_RESTART.md에서 새 얼굴/헤어 기준 시안→동일인물 방향 자료→Tripo H3.1 머리→형태/작화 재질과 얼굴 수용→전신/분리 의상·총기→리그/변형·Godot 인계 순서와 단계별 종료/실패 기준을 구체화했다. 이전 모델의 픽셀/형상·UV를 유지한 국소 보정은 재개 경로에서 제외했다. B-03 세부 진행표와 CURRENT/NEXT·기획 연계를 갱신했다.
 
 실제 Higgsfield 카탈로그·이미지/Tripo H3.1 스키마, 계정 잔액297, 첫 시안1장 GPT Image2.6 high/2k/4:5/PNG 견적2를 조회했다. 조회 기록과 원래 정면/측면 입력·프롬프트를 restart_plan/preflight.json에 보존했다. 이번 제출/실차감0·새 이미지/모델0이며 후속3D/전체 비용 견적은 새 자료 확정 후 진행한다. 전체1/8/B-03 재제작 준비·게임/기기/최종 승인 전이다.
+
+## 8.129. 플랜B B-03-01 — 새 정면 얼굴·헤어 시안 제작 (2026-11-29)
+
+`97cb0bdda312522bd447eaa7774c6168295cadcd`의 계획과 원화 네 장의 해시를 대조했다. 정면과 화면 오른쪽을 보는 측면을 입력한 GPT Image 2.6 high·2k·4:5·PNG 1건이 완료됐다. 작업 ID `7e41e4e8-6e5e-41a5-9b61-0ad3bfed4bc9`. 사전 견적 2크레딧, 제출 전후 실제 잔액 297→295. [정면 시안](../tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png) · [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/portrait_generation.json).
+
+원출력은 1792×2240이고 파일 검증과 눈매·머리 흐름·표정·턱선을 대조했다. 바깥 머리와 어깨 일부가 프레임에 잘린다. 프로듀서 기준 시안 수용 뒤 B-03-02의 같은 인물 양 측면·후면 자료를 진행한다. B-03 진행 중, 완료 1/8.
