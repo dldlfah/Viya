@@ -596,3 +596,8 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 
 - [공통 규격](PLAN_B_COSTUME_CONTRACT.md)은 바디/리그·교체 의상/헤어·장식/총기와 가림·식별자/호환·검수의 인계 설계다. 중립 기본형 제작 브리프에도 연결했다. 새 모델/의상/이미지·실행용 외형 리소스·상점/저장 구현은 없다.
 - 기존 c0286c24… 진단 모델/모든 원화·과거 자산·2D36클립363/임시3D/전투·저장 규칙은 불변이다. 이번 비용0·전체1/8/B-03규격 준비·정식 자산/교체 실행/실기·최종 승인 전.
+
+## 플랜B B-03 중립 흉상 v1 (2026-11-29)
+
+- [편집 원본](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/viya_neutral_bust.blend)는 기획·아트의 Blender 중립 흉상 검수본이다. 얼굴, 머리카락, 상체의 복식·장식을 따로 편집한다.
+- [비교 렌더](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/review.png)는 동일한 흉상 렌더 8장과 기준 원화 발췌 1장을 담았다. [제작 기록](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/README.md). 런타임 등록·전신 스키닝·코스튬 교체·프로듀서 수용은 후속이다. 이번 유료 제출과 차감은 0이다.

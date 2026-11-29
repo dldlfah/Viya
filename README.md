@@ -1,6 +1,6 @@
 # Viya — 모바일 서바이버 게임
 
-**플랜B 현재 제작 순서:** [중립 비야 인물 기본형](tools/higgsfield/requests/plan_b/b03/neutral_character_method_v1/README.md)에 [향후 코스튬 교체 규격](docs/PLAN_B_COSTUME_CONTRACT.md)을 적용한다. 기준 바디/공통 리그·동작과 의상·헤어/장식·총기 외형을 분리하며 현재 제작 수량은 비야1명·기본복1벌·총기1개다. 추가 판매복/상점·결제는 후속이다. 다음은 브리프·일관된 입력/현재 견적 구체화. 새 모델/의상/비용·게임/저장 변경0·B-03준비/전체1/8·실기/최종 승인 전. [계획124절](docs/PLANNED_WORK.md).
+**플랜B B-03 진행 중.** 기획·아트가 비야의 [중립 흉상 v1](tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/README.md)을 Blender로 제작했다. 얼굴과 머리카락, 상체의 의상·장식을 따로 편집할 수 있다. [다음 작업](docs/NEXT_TASK.md)은 얼굴 인상 검수이며, 전신·공통 리그는 얼굴 수용 뒤에 제작한다. 전체 완료 1/8. [코스튬 교체 규격](docs/PLAN_B_COSTUME_CONTRACT.md).
 
 **기획세션 재개:** [기획세션 연계문서](docs/PLANNING_SESSION_HANDOFF.md)에서 결정/미결정·현재 챕터·다음 작업·외부 작업ID/비용·납품/연결/검증 상태를 확인한다. 새 기획세션마다 읽고 의미 있는 작업/사용자 결정 뒤 같은 문서를 갱신한다. 실제 최신 HEAD와CURRENT/NEXT를 함께 대조한다.
 

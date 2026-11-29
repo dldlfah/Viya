@@ -1,0 +1,100 @@
+{
+  "file": "viya_neutral_bust.blend",
+  "sha256": "62a6a27d844d584e57d34208933eb86d242a8624e2a6649caae8b954cc2783f9",
+  "blender_reopen": "4.3.2",
+  "groups": {
+    "VIYA | Hair • flowing waves": 30,
+    "Head and eyes": 26,
+    "Body": 1,
+    "Default outfit": 25,
+    "Accessories": 4
+  },
+  "camera": "ORTHO",
+  "external_image_textures": 0,
+  "linked_libraries": 0,
+  "armatures": 0,
+  "animation_actions": 0,
+  "eyes": "Separate left/right sclera and iris mesh objects",
+  "paid_jobs": 0,
+  "credits_charged_for_this_unit": 0,
+  "footnotes": [
+    "Authoring units for bust only. No engine load or phone test.",
+    "Collections verified in Blender. Runtime costume swap and deformability untested.",
+    "360 degree inspection uses camera orbit around a fixed model."
+  ],
+  "saved_file_views": {
+    "source": "viya_neutral_bust.blend",
+    "blender": "4.3.2",
+    "mesh_objects": 67,
+    "mesh_control_vertices_sum": 98283,
+    "curve_objects": 19,
+    "armatures": 0,
+    "views": {
+      "front": [
+        0,
+        0
+      ],
+      "left45": [
+        -45,
+        0
+      ],
+      "right45": [
+        45,
+        0
+      ],
+      "left90": [
+        -90,
+        0
+      ],
+      "right90": [
+        90,
+        0
+      ],
+      "overhead": [
+        -18,
+        55
+      ],
+      "rear": [
+        180,
+        0
+      ],
+      "structure": [
+        24,
+        3
+      ]
+    },
+    "camera_ortho_scale_bust_units": 4.699999809265137,
+    "model_units_in_meters": 0.10000000149011612,
+    "source_image_textures": [],
+    "category_counts": {
+      "face": 26,
+      "hair": 30,
+      "bust": 30
+    }
+  },
+  "color_pixels_match_after_outliner_grouping": [
+    "front",
+    "left45",
+    "right45",
+    "left90",
+    "right90",
+    "overhead",
+    "rear",
+    "structure"
+  ],
+  "camera_orbit": {
+    "fps": 16,
+    "frames": 96,
+    "seconds": 6,
+    "size": [
+      396,
+      396
+    ],
+    "sha256": "790f8956b55a69d91c1c1e0dae1f29258a2e9fbff97ed03e494aa226da5c3aee"
+  },
+  "review_sheet": {
+    "original_crops": 1,
+    "model_views": 8,
+    "sha256": "202d5948550710efb90070a50ea728d73391caabdb191c631ef435057cf1f814"
+  }
+}
