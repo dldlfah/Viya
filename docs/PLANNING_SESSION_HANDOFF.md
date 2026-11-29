@@ -1,6 +1,6 @@
 # VIYA — 기획세션 연계문서
 
-갱신일: **2026-11-29 KST** · 역할: **기획·아트 세션 간 재개 안내**
+갱신일: **2026-11-30 KST** · 역할: **기획·아트 세션 간 재개 안내**
 
 새 기획세션은 이 문서에서 현재 결론과 다음 작업을 확인한 뒤 실제 원격 HEAD와 CURRENT/NEXT를 대조한다. 같은 파일을 계속 갱신하며 세션별 인수인계 파일을 새로 만들지 않는다. 상세 이력은 DEVELOPMENT_STATUS, 설계/챕터의 단일 진행표는 PLANNED_WORK에 보존한다.
 
@@ -9,25 +9,25 @@
 | 항목 | 현재 사실 |
 | --- | --- |
 | 저장소/브랜치 | https://github.com/dldlfah/Viya · `work/viya-turnaround-qa-20261117` |
-| 이번 대조 기준 | `46c00555aea6cf478acd2871ec5501ba37228e89` · 재개 시 실제 최신 원격 확인 |
-| 최신 사용자 지시 | 반복 실패 원인과 제작 순서를 정한 뒤 제작. |
-| 현재 제작 기준 | [재제작 계획](PLAN_B_ART_RESTART.md) · 계획140절 · [폐기 원장](../tools/higgsfield/requests/plan_b/b03/restart_plan/discarded_registry.json) |
-| 진행 | 전체 완료 1/8 · B-01 완료 · B-03-03 얼굴 면 구조 적합 미통과·전용 조형 원본 대기 · B-03-04 대기 |
-| 다음 한 작업 | 다음 단위는 원화에 맞춘 비야 전용 성인 애니풍 얼굴·목의 실제 조형 원본 확보다. [공개 두상 검수·전용 얼굴 조형 인계](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md). |
+| 이번 대조 기준 | `a14ef76564b5f617552e94e773d827a7ea347158` · 재개 시 실제 최신 원격 확인 |
+| 최신 사용자 제공 자료 | Meshy 비야 전신 GLB의 기본색 버전과 무텍스처 버전. Lunar Veil Enchantress는 전신 완성도 참고용이다. |
+| 현재 제작 기준 | [재제작 계획](PLAN_B_ART_RESTART.md) · 계획141절 · [폐기 원장](../tools/higgsfield/requests/plan_b/b03/restart_plan/discarded_registry.json) |
+| 진행 | 전체 완료 1/8 · B-01 완료 · B-03 Meshy 전신 초안 검수 · 외형 판단과 편집 가능 구조 확보 대기 |
+| 다음 한 작업 | Meshy 초안을 원화와 비교해 외형을 판단한다. 수용할 경우 두상·안구·앞머리를 분리한 편집 시험을 먼저 한다. [검수 근거](DEVELOPMENT_STATUS.md#8141-플랜b-b-03--meshy-전신-초안-검수-2026-11-30). |
 | 폐기 조형 | [폐기 이력](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md) · 제작 기반과 생성 입력에서 제외 |
 | 얼굴형 대조 자료 | [원화 얼굴 비교판](../tools/higgsfield/requests/plan_b/b03/face_reference_v1/review/face_reference_board.png) · [초안 단색·재질 렌더](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg) |
-| 현재 비용 사실 | 이번 제출·차감 0. 마지막 유료 작업 B-03-03 종료 잔액 274는 당시 값이다. |
+| 현재 비용 사실 | 이 검수 턴 제출·차감 0. Meshy 화면의 30크레딧은 견적이며 첨부 GLB에서 실제 차감·작업 ID는 확인되지 않는다. |
 | 제작 경로 | 새 중립 두상 기본형 → 단색 여러 각도에서 조형 검수 → 눈 구조·머리·작화 재질 → 얼굴 수용 → 전신·기본복·총기 → 공통 리그·교체 검수 → Godot 인계 |
 | 최신 게임 코드 기준 | `421f98471b54401109a74befac4d4f728d16d747` · B-02 opt-in 임시3D·방향 자동사격 기술 시범 |
 | 기존2D | 36클립363프레임 · GAME075 연결 기준`c0e95e4b96ba9c6c557e1e2229382f8ce0d466dd` |
 | 마지막 챕터 완료 알림 | 2026-11-28 B-01 완료. 새 계획/조회는 챕터 완료로 계산하지 않음 |
-| 승인/인계 상태 | Tripo 두상·표정 수정본·직접 조형 두상 모두 제작 후보에서 제외했다. 정식 모델 인계 대기. |
+| 승인/인계 상태 | Tripo 두상·표정 수정본·직접 조형 두상은 제작 후보에서 제외했다. Meshy 전신은 외형 비교 자료이며 정식 모델 인계 대기다. |
 
 ## 2. 다음 세션의 확인 순서
 
-1. README/AGENTS·제작 스킬·이 문서와 실제 원격/미커밋을 대조한다. CURRENT/NEXT·계획140·개발현황8.140 이후의 업데이트를 확인한다.
+1. README/AGENTS·제작 스킬·이 문서와 실제 원격/미커밋을 대조한다. CURRENT/NEXT·계획141·개발현황8.141 이후의 업데이트를 확인한다.
 2. 재제작 계획과 폐기 원장을 읽는다. 원화 네 장은 정체성과 방향 비교 기준이며 현재 두상과 표정 수정본은 실패 이력이다.
-3. 공개 두상 세 개와 새 얼굴 면 구조 적합 시험도 제외했다. [공개 얼굴 면 구조 시험 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_topology_trial/README.md). 전용 얼굴 제작은 [공개 두상 검수·전용 얼굴 조형 인계](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md)의 원화 역할·제출 기준을 따른다.
+3. Meshy 새 초안의 정면·양 45도·측면을 비교한다. 두 GLB는 같은 형상이고 안구·헤어·옷을 분리한 리그 자산은 아직 없다. 전용 얼굴 조형과 제출 시 [원화 역할·제출 기준](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md)을 적용한다.
 4. 기본형이 맞으면 B-03-04 눈 구조·머리·작화 재질, B-03-05 얼굴 수용을 거친다.
 5. 각 단계 완료 시 번호·산출물/근거·남은 한계·다음을 보고하고 같은 문서를 갱신한다. 프로듀서 판단과 자체 기술 검수·제작세션 실행은 각각 실제 근거를 남긴다.
 
