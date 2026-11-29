@@ -4,11 +4,11 @@
 
 새 기획세션은 [기획세션 연계문서](PLANNING_SESSION_HANDOFF.md)를 읽고 실제 최신 HEAD와 현재 작업을 대조한다.
 
-## 플랜B B-03-03 — 공개 두상 검수 완료, 비야 전용 조형 원본 대기
+## 플랜B B-03-03 — 기존 얼굴 면 구조 적합 시험 미통과
 
-공개 원본 두 곳에서 실제 두상 세 개를 Blender로 열어 정면·양 사선·측면을 검수했다. longwaveblouse는 눈확·코·입의 면이 울퉁불퉁했고, bobcoat는 둥근 눈과 짧고 뾰족한 하관의 인상이 어려 보였다. Face Base Woman은 코·입의 실사형 돌출과 각진 볼이 원화와 멀었다. 세 두상 모두 제작 기반에서 제외했다. [공개 두상 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/viya_face_base_comparison.jpg).
+원작자가 만든 공개 애니풍 얼굴의 연결 면을 사용해 비야 방향으로 볼·눈확·하관을 적합시키고, 목과 분리된 안구를 만들었다. 정면과 사선에서 코 아래·입 주변이 꺾이고 전체 인상이 원화보다 어려 보여 제작 기반에서 제외했다. 편집 파일은 로컬에서 다시 열어 얼굴·목과 별도 안구를 검증했다. [공개 얼굴 면 구조 시험 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_topology_trial/README.md).
 
-다음 단위는 원화에 맞춘 비야 전용 성인 애니풍 얼굴·목의 실제 조형 원본 확보다. [공개 두상 검수·전용 얼굴 조형 인계](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md). 비야 새 조형·생성·차감 0. 플랜B 전체 완료 1/8. [다음](NEXT_TASK.md).
+현재 필요한 것은 비야 원화의 성인 애니풍 비례를 구현하고 정면·사선에서 확인할 수 있는 전용 두상 편집 원본이다. 비야 제작 채택·유료 생성·차감 0. 플랜B 전체 완료 1/8. [다음](NEXT_TASK.md).
 
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 

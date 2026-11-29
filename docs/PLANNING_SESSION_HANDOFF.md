@@ -9,10 +9,10 @@
 | 항목 | 현재 사실 |
 | --- | --- |
 | 저장소/브랜치 | https://github.com/dldlfah/Viya · `work/viya-turnaround-qa-20261117` |
-| 이번 대조 기준 | `a06dc11534ac18daaed1e9c06f5d607688d7e654` · 재개 시 실제 최신 원격 확인 |
+| 이번 대조 기준 | `46c00555aea6cf478acd2871ec5501ba37228e89` · 재개 시 실제 최신 원격 확인 |
 | 최신 사용자 지시 | 반복 실패 원인과 제작 순서를 정한 뒤 제작. |
-| 현재 제작 기준 | [재제작 계획](PLAN_B_ART_RESTART.md) · 계획139절 · [폐기 원장](../tools/higgsfield/requests/plan_b/b03/restart_plan/discarded_registry.json) |
-| 진행 | 전체 완료 1/8 · B-01 완료 · B-03-03 공개 두상 세 개 제외·비야 전용 조형 원본 대기 · B-03-04 대기 |
+| 현재 제작 기준 | [재제작 계획](PLAN_B_ART_RESTART.md) · 계획140절 · [폐기 원장](../tools/higgsfield/requests/plan_b/b03/restart_plan/discarded_registry.json) |
+| 진행 | 전체 완료 1/8 · B-01 완료 · B-03-03 얼굴 면 구조 적합 미통과·전용 조형 원본 대기 · B-03-04 대기 |
 | 다음 한 작업 | 다음 단위는 원화에 맞춘 비야 전용 성인 애니풍 얼굴·목의 실제 조형 원본 확보다. [공개 두상 검수·전용 얼굴 조형 인계](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md). |
 | 폐기 조형 | [폐기 이력](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md) · 제작 기반과 생성 입력에서 제외 |
 | 얼굴형 대조 자료 | [원화 얼굴 비교판](../tools/higgsfield/requests/plan_b/b03/face_reference_v1/review/face_reference_board.png) · [초안 단색·재질 렌더](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg) |
@@ -25,9 +25,9 @@
 
 ## 2. 다음 세션의 확인 순서
 
-1. README/AGENTS·제작 스킬·이 문서와 실제 원격/미커밋을 대조한다. CURRENT/NEXT·계획139·개발현황8.139 이후의 업데이트를 확인한다.
+1. README/AGENTS·제작 스킬·이 문서와 실제 원격/미커밋을 대조한다. CURRENT/NEXT·계획140·개발현황8.140 이후의 업데이트를 확인한다.
 2. 재제작 계획과 폐기 원장을 읽는다. 원화 네 장은 정체성과 방향 비교 기준이며 현재 두상과 표정 수정본은 실패 이력이다.
-3. 공개 원본 두 곳에서 가져온 세 두상도 형상 검수에서 제외했다. 전용 얼굴 제작은 [공개 두상 검수·전용 얼굴 조형 인계](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md)의 원화 역할·제출 기준을 따른다.
+3. 공개 두상 세 개와 새 얼굴 면 구조 적합 시험도 제외했다. [공개 얼굴 면 구조 시험 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_topology_trial/README.md). 전용 얼굴 제작은 [공개 두상 검수·전용 얼굴 조형 인계](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md)의 원화 역할·제출 기준을 따른다.
 4. 기본형이 맞으면 B-03-04 눈 구조·머리·작화 재질, B-03-05 얼굴 수용을 거친다.
 5. 각 단계 완료 시 번호·산출물/근거·남은 한계·다음을 보고하고 같은 문서를 갱신한다. 프로듀서 판단과 자체 기술 검수·제작세션 실행은 각각 실제 근거를 남긴다.
 
@@ -36,7 +36,7 @@
 | 구분 | 내용 |
 | --- | --- |
 | 사용자 목표 | 승인 시안의 비야를 유지하며 디아블로3처럼 부드러운 움직임. 핵심 모습은 **이동·지속 사격·필살기**. 모든 강화 공격마다 전신 액션을 별도로 만들 필요는 없음 |
-| 확정 얼굴 제작 기준 | 성숙한 애니 작화 비례/비야 정체성 유지. 특정 표정·정면 픽셀 고정/국소 보정 경로 중단. 비야 전용 애니풍 조형 우선. 공개 모델에 대한 외형 검수 완료, 채택 0 |
+| 확정 얼굴 제작 기준 | 성숙한 애니 작화 비례/비야 정체성 유지. 특정 표정·정면 픽셀 고정/국소 보정 경로 중단. 비야 전용 애니풍 조형 우선. 공개 얼굴 면 구조 적합 미통과, 채택 0 |
 | 확정된 후속 사격 방향 | 기본 총기는 캐릭터가 바라보는 방향으로 자동 발사한다. 이 설계는 플랜B 시범에서 검증했다. |
 | 확장 목표 | 같은 모델/공통 뼈대·편집 원본과 독립 동작 자산으로 이후 액션 추가. 재장전/회피를 지금 모두 제작하지 않음 |
 | 우선 추천 제작 경로 | 원화풍3D 비야 한 모델·한 의상·한 총기, 공통 리그·실시간 동작 혼합, 기존2D 전투에 표시 합성. 실제 기능/원화 일치·성능 확인 뒤 채택하며 완성 모델 확보로 간주하지 않음 |

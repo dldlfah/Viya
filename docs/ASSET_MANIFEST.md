@@ -645,3 +645,7 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 ## 플랜B B-03-03 — 공개 두상 검수 자료 (2026-11-29)
 
 - [공개 두상 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/viya_face_base_comparison.jpg) · [공개 두상 검수·전용 얼굴 조형 인계](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_base_screening/README.md). CC0 공개 두상 세 개를 로컬 검수했다. 저장소에는 비교 렌더와 출처·해시·조형 인계를 보존한다. 비야 생산용 두상 채택 0.
+
+## 플랜B B-03-03 — 기존 애니풍 얼굴 면 구조 적합 검수 (2026-11-29)
+
+- [공개 얼굴 면 구조 시험 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/face_topology_trial/README.md). 공개 원본 이용 조건과 SHA-256, 편집 시험과 단색·기본색의 실패 화면 기록. 비야 생산용 두상 채택 0.
