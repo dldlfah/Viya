@@ -1,0 +1,40 @@
+{
+  "reason": "Unbounded Z-ring depth shear created a transverse nose ridge and back notch; spatially local continuous front-face weighting replaces it.",
+  "paid_submissions": 0,
+  "spent_credits": 0,
+  "archives": [
+    {
+      "file": "01_unbounded_depth_shear_model.zip",
+      "sha256": "f2b1943436072b75ec3a5f73da66e386a91bcf34f3d9049d3ce9e475aad25155",
+      "members": [
+        "viya_profile_refinement.blend"
+      ],
+      "adopted": false
+    },
+    {
+      "file": "01_unbounded_depth_shear_evidence.zip",
+      "sha256": "58c0e9eab186f92b25e86e854721c5d471656512fbfbb5050589e0fff30f050f",
+      "members": [
+        "parameters.json",
+        "refine_profile.py",
+        "build_result.json",
+        "reopen_result.json",
+        "vertex_displacements.csv",
+        "profile_curve.csv",
+        "review/color_front.png",
+        "review/color_screen_left_profile.png",
+        "review/clay_three_quarter.png",
+        "REJECTION.txt"
+      ],
+      "adopted": false
+    },
+    {
+      "file": "02_deep_subnose_valley_evidence.zip",
+      "sha256": "4639bb184609ad50f17eec2da7c49ce44c35e1f4a945bd68f883cf2451069f32",
+      "adopted": false,
+      "reason": "Under-nose depth valley too deep; broad mouth-depth support creates highlight shelf.",
+      "contains_model": false,
+      "reproduction": "Archived script and parameters load the unchanged parent .blend."
+    }
+  ]
+}

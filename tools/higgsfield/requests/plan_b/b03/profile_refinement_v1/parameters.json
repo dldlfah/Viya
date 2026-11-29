@@ -1,0 +1,125 @@
+{
+  "input_model": "../anime_face_rebuild_v1/viya_anime_face_rebuild.blend",
+  "input_sha256": "99a58339b70973ca14e97ef2fe09fd95a3e50acb2a562610b9d187dbabb21312",
+  "shape_key": "PROFILE_HeadCage_UNAPPROVED",
+  "target_front_center_y_by_original_z_m": [
+    [
+      0.027,
+      -0.0645
+    ],
+    [
+      0.035,
+      -0.0685
+    ],
+    [
+      0.048,
+      -0.0695
+    ],
+    [
+      0.06,
+      -0.071
+    ],
+    [
+      0.065,
+      -0.0725
+    ],
+    [
+      0.073,
+      -0.075
+    ],
+    [
+      0.078,
+      -0.0765
+    ],
+    [
+      0.082,
+      -0.079
+    ],
+    [
+      0.086,
+      -0.086
+    ],
+    [
+      0.091,
+      -0.084
+    ],
+    [
+      0.098,
+      -0.0795
+    ],
+    [
+      0.106,
+      -0.0765
+    ]
+  ],
+  "unchanged_upper_profile_knots_z_m": [
+    0.116,
+    0.13,
+    0.145,
+    0.17,
+    0.195,
+    0.215,
+    0.23
+  ],
+  "chin_lift_m": 0.0051,
+  "chin_lift_fade_z_m": [
+    0.027,
+    0.065
+  ],
+  "lower_jaw_width_reduction": 0.13,
+  "jaw_width_fade_z_m": [
+    0.042,
+    0.065
+  ],
+  "notes": "Authored anime head study, not calibrated anatomy. Continuous cage with front-face weighting and local X falloff for nose depth. Source nose dots are graphic registration marks. Source image/UV/color/topology and eye XZ layout unchanged.",
+  "depth_falloff_sigma_x_by_z_m": [
+    [
+      0.027,
+      0.055
+    ],
+    [
+      0.065,
+      0.055
+    ],
+    [
+      0.073,
+      0.02
+    ],
+    [
+      0.078,
+      0.018
+    ],
+    [
+      0.082,
+      0.01
+    ],
+    [
+      0.086,
+      0.009
+    ],
+    [
+      0.091,
+      0.01
+    ],
+    [
+      0.098,
+      0.012
+    ],
+    [
+      0.106,
+      0.014
+    ],
+    [
+      0.116,
+      0.025
+    ],
+    [
+      0.145,
+      0.04
+    ]
+  ],
+  "front_weight_blend_z_m": [
+    0.035,
+    0.065
+  ]
+}

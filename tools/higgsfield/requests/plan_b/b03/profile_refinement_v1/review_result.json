@@ -1,0 +1,28 @@
+{
+  "status": "PROFILE_CAGE_REFINEMENT_WIP",
+  "basis_zero_render_decoded_rgba_equal_to_input": false,
+  "basis_zero_render_difference": {
+    "different_pixels": 4,
+    "total_pixels": 327680,
+    "maximum_channel_byte_difference": 1,
+    "alpha_equal": true
+  },
+  "reopened_active_render_decoded_rgba_equal": true,
+  "four_reference_sha256_unchanged": true,
+  "input_model_sha256_unchanged": true,
+  "eyes_and_mouth_front_xz_unchanged_above_z_m": 0.065,
+  "paid_submissions": 0,
+  "spent_credits": 0,
+  "full_face_visual_pass": false,
+  "producer_acceptance": false,
+  "game_integration": false,
+  "review_findings": [
+    "Lower chin lifted and lower jaw narrowed as part of one reversible cage. Eye size/layout and source pixels unchanged.",
+    "Profile nose projection moves lower; lower face recedes less. This is authored stylization, not anatomical calibration.",
+    "Source eye expression is still a frontal color projection; independent ocular/lid geometry and lateral expression need more work.",
+    "Visible upper-lid creases/partial brows, eye wall depth and chin/neck transition remain incomplete. Hair/body/rig have not been added.",
+    "Horizontal highlights/coarse planes are still visible around the mouth in clay. Local profile correction is not whole-face acceptance; refine those surfaces before approval.",
+    "Clay multi-view inspection is independent of color/texture registration. Mesh persistence checks do not establish full likeness or self-intersection clearance."
+  ],
+  "next": "Keep the current cage reversible. Refine residual mouth-area planes plus eye/eyelid volume and three-quarter expression against the source, retaining anime eye size. Re-check the profile/clay before face05; do not conceal with color or lighting."
+}
