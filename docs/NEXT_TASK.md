@@ -8,8 +8,8 @@
 
 필요한 것은 승인된 비야 한 모델·한 의상·한 총기의 편집 원본(.blend), 스킨과 공통 뼈대가 포함된 GLB, 재질·텍스처다. 발 원점과 양손·총구 부착점은 인계 규격을 따른다. 수령하면 파일, 리그, 실제 표시 크기, 관절 변형과 총구 부착을 확인한다. [인계 규격](PLANNED_WORK.md#97-플랜b-b-01--제작-경로-시험과-인계-규격-초안-2026-11-28)
 
-## 기획·아트 다음 한 단위 — B-03-03 새 중립 두상 기본형 조형
+## 기획·아트 다음 한 단위 — B-03-03 볼·하관 입체 조형
 
-[두상 조형 작업 파일](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_workspace/viya_head_workspace.blend)의 `Head Geometry`에서 새 메시로 시작한다. 새 메시로 볼·하관·코와 입 주변의 깊이를 잡고, 같은 두상의 단색 정면·양 사선·양측면을 원화와 대조한다. 정면의 볼과 턱이 좁아지는 지점을 먼저 잡고, 양 사선의 입 주변 돌출과 양측면의 코·입·턱끝 관계를 확인한다. 원화 배경은 독립적인 시각 참조로 사용한다.
+[Blender 편집 파일](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_neutral_head_clay.blend)와 [원화·단색 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_head_clay_review.jpg)에서 이번 검수 결과를 확인한다. 정면에서 콧대 양옆 골이 깊고, 양 사선에서 눈 아래 볼과 턱이 원화보다 평평하고 두껍게 이어져 형태 검수를 보류했다. 눈확에서 코 옆·볼로 이어지는 면과 광대 아래부터 턱끝까지 좁아지는 폭·깊이를 다시 잡는다. 같은 단색 배율로 정면과 양 사선·양측면을 다시 비교해 비야의 볼·턱 윤곽과 입 깊이가 일관되게 읽히는지 판정한다.
 
-새 기본형의 .blend와 단색 렌더를 함께 검수한다. 기본형 통과 뒤 B-03-04 눈 구조·머리·재질과 B-03-05 얼굴 수용으로 진행한다. [재제작 계획](PLAN_B_ART_RESTART.md#3-두상-기본형-재설계와-검수).
+기본형의 품질 검수 통과 뒤 B-03-04 눈 구조·머리·재질과 B-03-05 얼굴 수용으로 진행한다. [작업·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md).

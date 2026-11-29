@@ -1,0 +1,72 @@
+{
+  "object": "VIYA | new neutral head",
+  "blender": "4.3.2",
+  "source_sha256": "8e634d6ccfd339391369f850a7ab8c90fb7194a76e3a2bc12a0cf67b1e6ee05d",
+  "control": {
+    "vertices": 1150,
+    "faces": 1220,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "degenerate_faces": 0,
+    "signed_volume": 2.5292926753403133
+  },
+  "evaluated": {
+    "vertices": 18946,
+    "triangles": 37888,
+    "disjoint_triangle_overlap_pairs": 0,
+    "bounds_xyz": [
+      [
+        -0.7667518258094788,
+        0.7667518854141235
+      ],
+      [
+        -0.7966737151145935,
+        0.7785626649856567
+      ],
+      [
+        -1.1899992227554321,
+        1.0211821794509888
+      ]
+    ]
+  },
+  "cameras": [
+    {
+      "frame": 1,
+      "name": "Front",
+      "ortho_scale": 2.5999999046325684
+    },
+    {
+      "frame": 20,
+      "name": "Three-quarter A",
+      "ortho_scale": 2.5999999046325684
+    },
+    {
+      "frame": 40,
+      "name": "Profile facing left",
+      "ortho_scale": 2.5999999046325684
+    },
+    {
+      "frame": 60,
+      "name": "Back",
+      "ortho_scale": 2.5999999046325684
+    },
+    {
+      "frame": 80,
+      "name": "Profile facing right",
+      "ortho_scale": 2.5999999046325684
+    },
+    {
+      "frame": 100,
+      "name": "Three-quarter B",
+      "ortho_scale": 2.5999999046325684
+    },
+    {
+      "frame": 120,
+      "name": "Game angle",
+      "ortho_scale": 2.5999999046325684
+    }
+  ],
+  "packed_reference_count": 4,
+  "texture_count": 0,
+  "armature_count": 0
+}

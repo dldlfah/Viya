@@ -4,11 +4,11 @@
 
 새 기획세션은 [기획세션 연계문서](PLANNING_SESSION_HANDOFF.md)를 읽고 실제 최신 HEAD와 현재 작업을 대조한다.
 
-## 플랜B B-03-03 — 새 두상 조형·검수 환경 준비
+## 플랜B B-03-03 — 새 중립 두상 제작, 형태 검수 보류
 
-새 중립 두상을 Blender에서 직접 조형하는 방식으로 첫 시험을 진행한다. 원화 네 장의 무변형 발췌와 정면·양 사선·양측면·후면·55도 고각 카메라를 하나의 Blender 파일에 넣었다. Blender 4.3.2에서 재개방과 임시 물체의 7각도 렌더를 확인했다. 기존 Tripo 두상과 표정 수정본은 얼굴형 미통과로 제작 후보에서 제외한 상태다. [두상 조형 작업 파일](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_workspace/viya_head_workspace.blend) · [작업 파일·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_workspace/README.md).
+빈 Blender 작업 파일에서 단면과 눈확·귀 연결면을 지정해 새 두상 메시를 만들었다. Blender 4.3.2로 저장 파일을 재개방하고 단색 7각도를 렌더링했다. [Blender 편집 파일](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_neutral_head_clay.blend) · [원화·단색 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_head_clay_review.jpg).
 
-두상 컬렉션은 비워 둔 상태다. 새 메시로 볼·하관·코와 입 주변의 깊이를 잡고, 같은 두상의 단색 정면·양 사선·양측면을 원화와 대조한다. 새 모델 생성·유료 제출·차감 0. B-03 진행, 플랜B 전체 완료 1/8. [다음](NEXT_TASK.md).
+양측면에서 입이 코끝보다 앞으로 나오지 않는다. 정면에서 콧대 양옆 골이 깊고, 양 사선에서 눈 아래 볼과 턱이 원화보다 평평하고 두껍게 이어져 형태 검수를 보류했다. 눈확에서 코 옆·볼로 이어지는 면과 광대 아래부터 턱끝까지 좁아지는 폭·깊이를 다시 잡는다. 유료 생성·차감 0. B-03 진행, 플랜B 전체 완료 1/8. [작업·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md) · [다음](NEXT_TASK.md).
 
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 
