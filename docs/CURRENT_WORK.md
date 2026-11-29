@@ -4,11 +4,11 @@
 
 새 기획세션은 [기획세션 연계문서](PLANNING_SESSION_HANDOFF.md)를 읽고 실제 최신 HEAD와 현재 작업을 대조한다.
 
-## 플랜B B-03-01 — 중립 얼굴·헤어 시안 제작, 프로듀서 수용 대기
+## 플랜B B-03-02 — 비야 정면·양 측면·후면 참조 확보
 
-Higgsfield GPT Image 2.6으로 새 정면 시안 한 장을 제작했다. 원화 정면으로 얼굴과 화풍을, 화면 오른쪽을 보는 측면으로 코·입·턱의 윤곽을 참고했다. 길게 뻗는 윗눈선, 짙은 갈색 웨이브와 비대칭 앞머리를 확인했다. 눈과 턱은 정면에서 읽히며 바깥쪽 머리와 어깨 장식은 프레임 밖까지 이어진다. [정면 시안](../tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png) · [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/portrait_generation.json).
+프로듀서의 후속 ‘다음’을 B-03-01 정면 시안을 작업 기준으로 삼아 진행하라는 뜻으로 해석했다. 해당 정면과 방향별 원화를 참조해 양 측면과 후면을 각 한 장 제작했다. 정면 시안과 비교했을 때 양쪽 측면에서 한쪽 눈과 코·입·턱의 윤곽이 읽히며, 후면에 얼굴이 드러나지 않는다. 짙은 갈색 웨이브와 아이보리 칼라가 이어진다. 측면 간 턱끝의 각도와 옆머리 볼륨에 작은 차이가 있고 어깨 아래 머리 끝은 화면에 담기지 않았다. 첫 3D 두상 시험의 참조로 사용한다. [네 방향 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_turnaround_review.jpg) · [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/generation.json).
 
-원출력 PNG 1792×2240. 작업 ID `7e41e4e8-6e5e-41a5-9b61-0ad3bfed4bc9` 완료. 한 건 제출, 잔액 297→295로 2크레딧 차감 확인. 프로듀서 기준 시안 수용 뒤 B-03-02에서 같은 인물의 방향 자료를 만든다. 플랜B 전체 완료 1/8. [이력 8.129](DEVELOPMENT_STATUS.md) · [계획 129](PLANNED_WORK.md) · [다음](NEXT_TASK.md).
+Higgsfield GPT Image 2.6 high·2k·4:5로 세 건 완료. 원출력 RGB PNG 1792×2240 세 장을 보존했다. 사전 견적과 실제 차감은 6크레딧이고 잔액은 295→289다. 다음은 B-03-03 Tripo H3.1로 두상 초안 한 개를 제작하고 네 방향의 코·턱·머리 형태를 대조하는 단계다. [이력 8.130](DEVELOPMENT_STATUS.md) · [다음](NEXT_TASK.md).
 
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 

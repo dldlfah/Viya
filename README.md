@@ -1,6 +1,6 @@
 # Viya — 모바일 서바이버 게임
 
-**플랜B B-03-01 기준 시안 제작.** [새 정면 얼굴·헤어 시안](tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png) 1장과 제작 기록을 보존했다. 실제 차감은 2크레딧이다. 프로듀서가 기준 시안을 수용한 뒤 같은 인물의 방향 자료를 제작한다. 전체 완료 1/8. [재제작 계획](docs/PLAN_B_ART_RESTART.md) · [현재 작업](docs/CURRENT_WORK.md).
+**플랜B B-03-02 방향 자료 제작.** 새 정면에 이어 양 측면·후면을 제작했다. [네 방향 비교](tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_turnaround_review.jpg). 다음은 Tripo H3.1 두상 초안 한 개다. [재제작 계획](docs/PLAN_B_ART_RESTART.md) · [현재 작업](docs/CURRENT_WORK.md).
 
 **기획세션 재개:** [기획세션 연계문서](docs/PLANNING_SESSION_HANDOFF.md)에서 결정/미결정·현재 챕터·다음 작업·외부 작업ID/비용·납품/연결/검증 상태를 확인한다. 새 기획세션마다 읽고 의미 있는 작업/사용자 결정 뒤 같은 문서를 갱신한다. 실제 최신 HEAD와CURRENT/NEXT를 함께 대조한다.
 

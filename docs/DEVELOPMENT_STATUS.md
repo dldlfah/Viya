@@ -2766,3 +2766,9 @@ PLAN_B_ART_RESTART.md에서 새 얼굴/헤어 기준 시안→동일인물 방�
 `97cb0bdda312522bd447eaa7774c6168295cadcd`의 계획과 원화 네 장의 해시를 대조했다. 정면과 화면 오른쪽을 보는 측면을 입력한 GPT Image 2.6 high·2k·4:5·PNG 1건이 완료됐다. 작업 ID `7e41e4e8-6e5e-41a5-9b61-0ad3bfed4bc9`. 사전 견적 2크레딧, 제출 전후 실제 잔액 297→295. [정면 시안](../tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png) · [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/portrait_generation.json).
 
 원출력은 1792×2240이고 파일 검증과 눈매·머리 흐름·표정·턱선을 대조했다. 바깥 머리와 어깨 일부가 프레임에 잘린다. 프로듀서 기준 시안 수용 뒤 B-03-02의 같은 인물 양 측면·후면 자료를 진행한다. B-03 진행 중, 완료 1/8.
+
+## 8.130. 플랜B B-03-02 — 정면에 맞춘 양 측면·후면 생성과 비교 (2026-11-29)
+
+원격 `d6ab30315940e9b6c0c4c481b4c79bf68d223414`와 소스 해시를 확인했다. B-03-01 보고에 대한 사용자 ‘다음’을 정면 시안을 B-03-02의 작업 기준으로 사용하라는 뜻으로 해석했다. GPT Image 2.6의 입력은 새 정면 시안 한 장과 각 방향의 기존 원화 한 장이다. 양쪽 측면·후면에 한 건씩 제출했고 3건 완료했다. 각각 high·2k·4:5, PNG 1792×2240. 잔액 295→289로 6크레딧 차감 확인. [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/generation.json)에 설정·작업 ID·파일 해시를 담았다.
+
+정면 시안과 비교했을 때 양쪽 측면에서 한쪽 눈과 코·입·턱의 윤곽이 읽히며, 후면에 얼굴이 드러나지 않는다. 짙은 갈색 웨이브와 아이보리 칼라가 이어진다. 측면 간 턱끝의 각도와 옆머리 볼륨에 작은 차이가 있고 어깨 아래 머리 끝은 화면에 담기지 않았다. 첫 3D 두상 시험의 참조로 사용한다. [네 방향 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_turnaround_review.jpg). B-03-02 방향 자료 확보 완료, 다음은 B-03-03 두상 초안이다. 전체 완료 1/8.

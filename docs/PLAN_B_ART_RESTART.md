@@ -2,7 +2,7 @@
 
 2026-11-29 KST · 기획·아트 · 시작 기준 `8d6b7eee4e822bf60e043ed69bfa07581cba22fb`
 
-B-03-01 정면 시안 제작과 자체 검수를 마쳤다. [정면 시안](../tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png) · [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/portrait_generation.json). 프로듀서 수용 뒤 B-03-02를 진행한다. 아래 견적과 첫 실행 단위는 제작 전 기록이다.
+B-03-02 네 방향 참조를 확보했다. [네 방향 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_turnaround_review.jpg) · [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/generation.json). 다음은 B-03-03 두상 시험이다. 아래 첫 시안의 실행 조건과 견적은 제작 전 계획의 기록이다.
 
 ## 1. 이번 결정과 재출발점
 
@@ -41,7 +41,7 @@ VRoid는 애니 캐릭터 편집 대안으로 조사한 상태다. 현재 실행
 
 ## 4. B-03 세부 순서와 각 단계의 종료 조건
 
-이 표는 기존 B-03 세부 진행표를 대체한다. 현재 B-03-01 시안을 제작했고 기준 시안 수용을 기다린다. 준비 자료/조회 완료를 이미지나 모델 제작 완료로 세지 않는다.
+이 표는 기존 B-03 세부 진행표를 대체한다. B-03-02까지 방향 자료를 확보했다. 준비 자료/조회 완료를 이미지나 모델 제작 완료로 세지 않는다.
 
 | 번호 | 작업·담당 | 산출물과 종료 조건 |
 | --- | --- | --- |

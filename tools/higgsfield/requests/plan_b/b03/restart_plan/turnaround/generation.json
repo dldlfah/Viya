@@ -1,0 +1,144 @@
+{
+  "date_kst": "2026-11-29",
+  "stage": "B-03-02",
+  "baseline_commit": "d6ab30315940e9b6c0c4c481b4c79bf68d223414",
+  "scope_assumption": "Producer said 다음 after seeing the B-03-01 portrait, interpreted as accepting it as working reference for B-03-02.",
+  "balance": {
+    "before": 295,
+    "after": 289,
+    "observed_debit": 6
+  },
+  "quoted_total": 6,
+  "submissions": 3,
+  "reference_front": {
+    "file": "viya_neutral_front.png",
+    "sha256": "f60c53542dcf78b57fd9e8490c1ecf09a78e392d960f59257b01d3e764222e24"
+  },
+  "views": [
+    {
+      "direction": "left_profile",
+      "expected_view": "TRUE PROFILE facing SCREEN LEFT with nose pointing to the left edge. A perfect 90-degree side view, one visible eye, one exposed near ear/earring when permitted by hair. The far eye, far eyebrow and far cheek are occluded by the skull. Keep the calm visible eye looking straight along the direction of the nose. Use reference 2 to check forehead–nose–lip–chin silhouette but preserve the master eyes/hair palette and neckline.",
+      "job_id": "6994bf32-a7b9-469d-bce9-efac98a8d0f4",
+      "status": "completed",
+      "quote_credits": 2,
+      "request": {
+        "model": "gpt_image_2_6",
+        "prompt": "Create exactly one orthographic character turnaround portrait of the same adult VIYA shown in reference image 1 at a new camera angle. Reference image 1 is the master for facial identity, linework/color, hairstyle and clothing. Reference image 2 is direction and silhouette guidance only. Match the upright level neutral head, calm closed lips, eye level, forehead and fine nose, narrow jaw, layered dark-brown wavy hair, off-center part and direction of each fringe lock, subtle bronze diamond earrings, ivory standing neckline and black/bronze pauldrons of the master. Keep the design asymmetric where the master is asymmetric. The camera circles horizontally around the fixed nose-to-neck axis at eye height. Long-lens orthographic appearance, plain light warm gray backdrop, even soft illumination, painterly dark-fantasy anime character design. Preserve a matching head size and vertical placement: crown near upper margin, eyes at approximately 36% of image height for the profiles, chin around 59%, standing collar around 66%. Center the skull rather than the visible face. Include crown and back of skull with clear margins in that direction. Show upper shoulders and waves falling past shoulders. A single clean reference image of a single head and shoulders, no text, layout, framing borders, dramatic head tilt, or new design. TRUE PROFILE facing SCREEN LEFT with nose pointing to the left edge. A perfect 90-degree side view, one visible eye, one exposed near ear/earring when permitted by hair. The far eye, far eyebrow and far cheek are occluded by the skull. Keep the calm visible eye looking straight along the direction of the nose. Use reference 2 to check forehead–nose–lip–chin silhouette but preserve the master eyes/hair palette and neckline.",
+        "medias": [
+          {
+            "role": "image",
+            "value": "https://raw.githubusercontent.com/dldlfah/Viya/d6ab30315940e9b6c0c4c481b4c79bf68d223414/tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png"
+          },
+          {
+            "role": "image",
+            "value": "https://raw.githubusercontent.com/dldlfah/Viya/d6ab30315940e9b6c0c4c481b4c79bf68d223414/assets/characters/plan_b_viya/candidate_03/references/screen_left_profile.png"
+          }
+        ],
+        "quality": "high",
+        "resolution": "2k",
+        "aspect_ratio": "4:5",
+        "background": "opaque",
+        "output_format": "png",
+        "count": 1,
+        "batch_size": 1
+      },
+      "observation": "화면 왼쪽을 보는 90도 측면으로 읽힌다. 가까운 눈 하나와 귀·귀걸이, 코끝·입술·턱선이 보인다.",
+      "limitation": "정면보다 턱 끝이 약간 네모지고 목 앞 윤곽이 곧다.",
+      "output": {
+        "name": "viya_profile_screen_left.png",
+        "bytes": 5434996,
+        "width": 1792,
+        "height": 2240,
+        "mode": "RGB",
+        "sha256": "7b2d31c721c697ae1ebe2cf36c34e95d18d94459d7b7423341549bbd7d883605"
+      }
+    },
+    {
+      "direction": "right_profile",
+      "expected_view": "TRUE PROFILE facing SCREEN RIGHT with nose pointing to the right edge. A perfect 90-degree side view, one visible eye, one exposed near ear/earring when permitted by hair. The far eye, far eyebrow and far cheek are occluded by the skull. Keep the calm visible eye looking straight along the direction of the nose. Use reference 2 to check forehead–nose–lip–chin silhouette but preserve the master eyes/hair palette and neckline.",
+      "job_id": "756c9453-80a6-46f2-bc55-e8978bd7b4b3",
+      "status": "completed",
+      "quote_credits": 2,
+      "request": {
+        "model": "gpt_image_2_6",
+        "prompt": "Create exactly one orthographic character turnaround portrait of the same adult VIYA shown in reference image 1 at a new camera angle. Reference image 1 is the master for facial identity, linework/color, hairstyle and clothing. Reference image 2 is direction and silhouette guidance only. Match the upright level neutral head, calm closed lips, eye level, forehead and fine nose, narrow jaw, layered dark-brown wavy hair, off-center part and direction of each fringe lock, subtle bronze diamond earrings, ivory standing neckline and black/bronze pauldrons of the master. Keep the design asymmetric where the master is asymmetric. The camera circles horizontally around the fixed nose-to-neck axis at eye height. Long-lens orthographic appearance, plain light warm gray backdrop, even soft illumination, painterly dark-fantasy anime character design. Preserve a matching head size and vertical placement: crown near upper margin, eyes at approximately 36% of image height for the profiles, chin around 59%, standing collar around 66%. Center the skull rather than the visible face. Include crown and back of skull with clear margins in that direction. Show upper shoulders and waves falling past shoulders. A single clean reference image of a single head and shoulders, no text, layout, framing borders, dramatic head tilt, or new design. TRUE PROFILE facing SCREEN RIGHT with nose pointing to the right edge. A perfect 90-degree side view, one visible eye, one exposed near ear/earring when permitted by hair. The far eye, far eyebrow and far cheek are occluded by the skull. Keep the calm visible eye looking straight along the direction of the nose. Use reference 2 to check forehead–nose–lip–chin silhouette but preserve the master eyes/hair palette and neckline.",
+        "medias": [
+          {
+            "role": "image",
+            "value": "https://raw.githubusercontent.com/dldlfah/Viya/d6ab30315940e9b6c0c4c481b4c79bf68d223414/tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png"
+          },
+          {
+            "role": "image",
+            "value": "https://raw.githubusercontent.com/dldlfah/Viya/d6ab30315940e9b6c0c4c481b4c79bf68d223414/assets/characters/plan_b_viya/candidate_03/references/screen_right_profile.png"
+          }
+        ],
+        "quality": "high",
+        "resolution": "2k",
+        "aspect_ratio": "4:5",
+        "background": "opaque",
+        "output_format": "png",
+        "count": 1,
+        "batch_size": 1
+      },
+      "observation": "화면 오른쪽을 보는 90도 측면으로 읽힌다. 가까운 눈 하나와 귀·귀걸이, 코끝·입술·턱선이 보인다.",
+      "limitation": "왼쪽을 보는 측면보다 턱선이 둥글고 아래로 조금 더 내려온다.",
+      "output": {
+        "name": "viya_profile_screen_right.png",
+        "bytes": 5460389,
+        "width": 1792,
+        "height": 2240,
+        "mode": "RGB",
+        "sha256": "1ac0799735bbc529e473a66093c6d27cbae42905a3458b3296cfe794e8b917ed"
+      }
+    },
+    {
+      "direction": "back",
+      "expected_view": "TRUE BACK VIEW at 180 degrees, back of head and upper shoulders. Face is fully away from the camera, with no visible eye, brow, nose, mouth, or cheek. Preserve the crown flow from the same off-center root, rich dark-brown broad waves narrowing and overlapping naturally as they fall along the back, and the shoulder armor and neckline seen from their rear. Use the second image for the back silhouette only. Camera behind the center of the skull with neither shoulder closer.",
+      "job_id": "24c9c2b2-badb-44bd-9ac0-160202c0b099",
+      "status": "completed",
+      "quote_credits": 2,
+      "request": {
+        "model": "gpt_image_2_6",
+        "prompt": "Create exactly one orthographic character turnaround portrait of the same adult VIYA shown in reference image 1 at a new camera angle. Reference image 1 is the master for facial identity, linework/color, hairstyle and clothing. Reference image 2 is direction and silhouette guidance only. Match the upright level neutral head, calm closed lips, eye level, forehead and fine nose, narrow jaw, layered dark-brown wavy hair, off-center part and direction of each fringe lock, subtle bronze diamond earrings, ivory standing neckline and black/bronze pauldrons of the master. Keep the design asymmetric where the master is asymmetric. The camera circles horizontally around the fixed nose-to-neck axis at eye height. Long-lens orthographic appearance, plain light warm gray backdrop, even soft illumination, painterly dark-fantasy anime character design. Preserve a matching head size and vertical placement: crown near upper margin, eyes at approximately 36% of image height for the profiles, chin around 59%, standing collar around 66%. Center the skull rather than the visible face. Include crown and back of skull with clear margins in that direction. Show upper shoulders and waves falling past shoulders. A single clean reference image of a single head and shoulders, no text, layout, framing borders, dramatic head tilt, or new design. TRUE BACK VIEW at 180 degrees, back of head and upper shoulders. Face is fully away from the camera, with no visible eye, brow, nose, mouth, or cheek. Preserve the crown flow from the same off-center root, rich dark-brown broad waves narrowing and overlapping naturally as they fall along the back, and the shoulder armor and neckline seen from their rear. Use the second image for the back silhouette only. Camera behind the center of the skull with neither shoulder closer.",
+        "medias": [
+          {
+            "role": "image",
+            "value": "https://raw.githubusercontent.com/dldlfah/Viya/d6ab30315940e9b6c0c4c481b4c79bf68d223414/tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png"
+          },
+          {
+            "role": "image",
+            "value": "https://raw.githubusercontent.com/dldlfah/Viya/d6ab30315940e9b6c0c4c481b4c79bf68d223414/assets/characters/plan_b_viya/candidate_03/references/back.png"
+          }
+        ],
+        "quality": "high",
+        "resolution": "2k",
+        "aspect_ratio": "4:5",
+        "background": "opaque",
+        "output_format": "png",
+        "count": 1,
+        "batch_size": 1
+      },
+      "observation": "뒤통수와 양 어깨가 정면으로 보이며 얼굴은 가려진다. 정수리의 머릿결이 등 아래로 이어진다.",
+      "limitation": "목 뒤에서 머리가 벌어지는 모양과 갑옷 장식은 후속 전신 조형의 참고 범위다.",
+      "output": {
+        "name": "viya_back.png",
+        "bytes": 5305399,
+        "width": 1792,
+        "height": 2240,
+        "mode": "RGB",
+        "sha256": "df117c30d6cf05eb916570eef6dbae525121d8bce8f7f8a8e8f27903063549c8"
+      }
+    }
+  ],
+  "review": {
+    "decision": "USABLE_AS_INPUTS_FOR_FIRST_B03_03_HEAD_TRIAL",
+    "retained": "All three original unmodified PNGs",
+    "limitations": [
+      "Freehand turnaround references. The facial depth across views is not calibrated.",
+      "Side-view chin contour and hair volume differ slightly across angles. Eye line is close but not pixel-registered.",
+      "Hair ends extend below shoulder crops. This set is for a head study."
+    ],
+    "input_order_note": "The two profile names describe the direction of the nose on screen. Verify the model reference slot mapping before submission.",
+    "comparison": "viya_turnaround_review.jpg"
+  }
+}

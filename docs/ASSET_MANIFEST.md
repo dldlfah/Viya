@@ -617,3 +617,8 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 
 - [정면 시안](../tools/higgsfield/requests/plan_b/b03/restart_plan/viya_neutral_front.png). 원출력 RGB PNG 1792×2240, 5,669,717바이트. SHA-256 `f60c53542dcf78b57fd9e8490c1ecf09a78e392d960f59257b01d3e764222e24`.
 - [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/portrait_generation.json)에 사용 참조·옵션·완료 작업 ID 및 잔액 297→295로 확인한 2크레딧 차감을 기록했다. 프로듀서 기준 시안 수용 대기.
+
+## 플랜B B-03-02 — 비야 양 측면·후면 참조 (2026-11-29)
+
+- RGB PNG 1792×2240 원출력 3장과 [네 방향 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/viya_turnaround_review.jpg)를 같은 디렉터리에 보존했다. 각 파일 SHA-256, 참조 입력, 생성 설정과 완료 작업 ID는 [생성 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/turnaround/generation.json)에 있다.
+- 정면과 합쳐 첫 3D 두상 시험의 참조로 채택했다. 옆머리 볼륨과 양 측면 턱끝의 차이는 두상 검수 항목이다. 3건 완료, 6크레딧 차감·잔액 289.
