@@ -12,6 +12,8 @@
 
 이번 유료 생성 제출 0건, 차감 0크레딧. 기존 2D는 36클립·363프레임이며 게임·저장 변경은 없다. B-01 완료, 전체 **1/8**. [이력 8.125](DEVELOPMENT_STATUS.md) · [계획 125](PLANNED_WORK.md) · [코스튬 교체 규격](PLAN_B_COSTUME_CONTRACT.md).
 
+다운로드 실패 보고에 따라 동일한 [ZIP 묶음](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/VIYA_neutral_bust_v1.zip)을 작업 브랜치의 GitHub 파일로 추가했다. 프로듀서 PC의 수신 성공은 아직 확인 전이다.
+
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 
 실제 원격40b9ed5와 깨끗한 작업 트리를 대조하고 Blender4.3.2에서 [코 형태·입선UV 편집 시험](../tools/higgsfield/requests/plan_b/b03/face_edit_trial_v1/README.md)을 수행했다. 후보03은 격리 진단 표본으로만 연결했다. 폐기01/02를 불러오지 않았고03을 정식 몸/머리로 채택하지 않았다.

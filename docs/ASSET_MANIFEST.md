@@ -601,3 +601,5 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 
 - [편집 원본](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/viya_neutral_bust.blend)는 기획·아트의 Blender 중립 흉상 검수본이다. 얼굴, 머리카락, 상체의 복식·장식을 따로 편집한다.
 - [비교 렌더](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/review.png)는 동일한 흉상 렌더 8장과 기준 원화 발췌 1장을 담았다. [제작 기록](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/README.md). 런타임 등록·전신 스키닝·코스튬 교체·프로듀서 수용은 후속이다. 이번 유료 제출과 차감은 0이다.
+
+- 다운로드 경로 보완. 채팅 다운로드 실패 보고에 따라 동일한 [ZIP 묶음](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/VIYA_neutral_bust_v1.zip)을 작업 브랜치에 보존했다. 4,161,174바이트, SHA-256 `50471e47a4280c83e3539b641d3b10b3d6ee48ed4c542c5704a1cdeb1878d8fb`. 원본 모델·영상·비교판·검수 JSON과 바이트 일치를 확인했다.

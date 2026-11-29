@@ -2,6 +2,10 @@
 
 기획·아트 작업. 제작을 시작한 브랜치는 `work/viya-turnaround-qa-20261117`이며 시작 커밋은 `1253ab72e4afb6b1f69490a3fc93b141c090fae1`이다. 이번 단위는 **같은 얼굴을 여러 방향으로 돌려 볼 수 있는 편집용 흉상**이다. 성인 비야의 차분한 인상, 애니메이션의 눈 비례, 짙은 갈색 웨이브를 목표로 한다.
 
+## 파일 받기
+
+[ZIP 묶음](VIYA_neutral_bust_v1.zip)에 Blender 원본, 회전 영상, 비교판, 검수 기록을 담았다. 용량은 4,161,174바이트이고 SHA-256은 `50471e47a4280c83e3539b641d3b10b3d6ee48ed4c542c5704a1cdeb1878d8fb`다. GitHub 파일 페이지의 **Download raw file** 버튼으로 받을 수 있다. 개별 [Blender 원본](viya_neutral_bust.blend)도 같은 방법으로 받는다.
+
 ## 제작 입력
 
 [원화 네 장](../../../../../../assets/characters/plan_b_viya/candidate_03/references/)의 해시를 [원본 관찰 기록](../face_reference_v1/face_landmarks.json)과 대조했다. 전신과 아래 원천 픽셀 영역을 별도로 확인했다. 좌표는 원본 왼쪽 위 기준 `(x0, y0, x1, y1)`이다.

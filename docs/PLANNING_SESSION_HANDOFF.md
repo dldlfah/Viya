@@ -25,6 +25,8 @@
 
 실제 최신 상태는 [CURRENT_WORK](CURRENT_WORK.md), 다음 실행은 [NEXT_TASK](NEXT_TASK.md), 챕터별 담당·완료 기준/상태는 [PLANNED_WORK](PLANNED_WORK.md)96절을 따른다. 위 표는 재개 시점의 요약이므로 변경이 있으면 함께 갱신한다.
 
+다운로드 재전달은 [GitHub ZIP 묶음](../tools/higgsfield/requests/plan_b/b03/neutral_bust_v1/VIYA_neutral_bust_v1.zip)과 개별 Blender 원본으로 한다. 프로듀서는 채팅 링크의 다운로드 실패를 두 차례 보고했다. 서버 측 파일 읽기·무결성 확인과 프로듀서 PC 수신 성공은 구분한다.
+
 ## 2. 다음 세션의 확인 순서
 
 1. README와 AGENTS, `.agents/skills/viya-game-production/SKILL.md`, 이 연계문서를 읽는다. 실제 저장소/브랜치·원격 HEAD·미커밋/동시 작업을 확인한다. 사용자 변경과 다른 세션 작업을 버리거나 강제 덮어쓰지 않는다.
