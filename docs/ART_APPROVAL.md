@@ -357,3 +357,7 @@ B-03-01 결과 보고 뒤 프로듀서의 ‘다음’을 해당 정면으로 �
 ## 2026-11-29 — B-03-03 두상 조형 미통과
 
 프로듀서는 얼굴형 자체를 지적했다. Tripo 두상과 그 위에서 작업한 Blender 표정 수정본을 제작 후보에서 제외했다. 원출력과 비교판은 검수 이력으로 보존한다. 새 기본형을 확보하고 사선과 측면에서 윤곽·볼륨 검수를 진행한 뒤 표정·재질로 넘어간다. 얼굴 수용은 B-03-05에 기록한다. [원화 얼굴 비교판](../tools/higgsfield/requests/plan_b/b03/face_reference_v1/review/face_reference_board.png) · [초안 단색·재질 렌더](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg).
+
+## 2026-11-29 — B-03-03 직접 조형 두상 폐기
+
+프로듀서가 B-03-03 직접 조형 두상의 전체 얼굴형을 보고 폐기를 지시했다. 메시와 파생본을 제작 후보·후속 조형 기반·생성 입력·납품에서 제외했다. 얼굴 승인 및 정식 자산 인계 대기. [폐기 이력](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md).

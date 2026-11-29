@@ -4,11 +4,11 @@
 
 새 기획세션은 [기획세션 연계문서](PLANNING_SESSION_HANDOFF.md)를 읽고 실제 최신 HEAD와 현재 작업을 대조한다.
 
-## 플랜B B-03-03 — 새 중립 두상 제작, 형태 검수 보류
+## 플랜B B-03-03 — 직접 조형 두상 폐기
 
-빈 Blender 작업 파일에서 단면과 눈확·귀 연결면을 지정해 새 두상 메시를 만들었다. Blender 4.3.2로 저장 파일을 재개방하고 단색 7각도를 렌더링했다. [Blender 편집 파일](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_neutral_head_clay.blend) · [원화·단색 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_head_clay_review.jpg).
+프로듀서가 B-03-03 직접 조형 두상의 전체 얼굴형을 보고 폐기를 지시했다. 메시와 파생본을 제작 후보·후속 조형 기반·생성 입력·납품에서 제외했다. 기존 메시의 볼·턱을 이어서 조형하던 대기 작업을 취소했다. 편집본과 검수 자료는 실패 이력으로 보존한다. [폐기 이력](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md).
 
-양측면에서 입이 코끝보다 앞으로 나오지 않는다. 정면에서 콧대 양옆 골이 깊고, 양 사선에서 눈 아래 볼과 턱이 원화보다 평평하고 두껍게 이어져 형태 검수를 보류했다. 눈확에서 코 옆·볼로 이어지는 면과 광대 아래부터 턱끝까지 좁아지는 폭·깊이를 다시 잡는다. 유료 생성·차감 0. B-03 진행, 플랜B 전체 완료 1/8. [작업·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md) · [다음](NEXT_TASK.md).
+아트 작업을 재개할 때 원화를 기준으로 다른 제작 방식을 검토한다. 새 조형·생성·차감 0. 플랜B 전체 완료 1/8. [다음](NEXT_TASK.md).
 
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 

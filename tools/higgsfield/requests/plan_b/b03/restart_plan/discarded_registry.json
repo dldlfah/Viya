@@ -144,6 +144,13 @@
       "path": "tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression",
       "status": "REJECTED_FACE_SHAPE",
       "scope": "Expression edits based on the rejected head geometry; retained for review"
+    },
+    {
+      "path": "tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1",
+      "status": "DISCARDED_BY_PRODUCER",
+      "scope": "Directly modeled neutral head and derivatives. Retain the historical source, builder and review evidence.",
+      "rejected_commit": "8c88149e9caaff154f174670982a176034d740a3",
+      "reason": "Producer rejected the overall head form."
     }
   ],
   "retained_reference_images": [

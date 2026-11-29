@@ -1,6 +1,6 @@
 # Viya — 모바일 서바이버 게임
 
-**플랜B B-03 — 두상 기본형 재설계.** 현재 Tripo 초안과 표정 수정본은 제작 후보에서 제외했다. [현재 작업](docs/CURRENT_WORK.md) · [다음 작업](docs/NEXT_TASK.md).
+**플랜B B-03 — 직접 조형 두상 폐기.** 이번 두상과 파생본을 제작 후보에서 제외했다. [현재 작업](docs/CURRENT_WORK.md) · [다음 작업](docs/NEXT_TASK.md).
 
 **기획세션 재개:** [기획세션 연계문서](docs/PLANNING_SESSION_HANDOFF.md)에서 결정/미결정·현재 챕터·다음 작업·외부 작업ID/비용·납품/연결/검증 상태를 확인한다. 새 기획세션마다 읽고 의미 있는 작업/사용자 결정 뒤 같은 문서를 갱신한다. 실제 최신 HEAD와CURRENT/NEXT를 함께 대조한다.
 

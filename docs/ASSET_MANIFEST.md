@@ -640,4 +640,4 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 ## 플랜B B-03-03 — 직접 조형 중립 두상 시험 (2026-11-29)
 
 - [Blender 편집 파일](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_neutral_head_clay.blend), SHA-256 `8e634d6ccfd339391369f850a7ab8c90fb7194a76e3a2bc12a0cf67b1e6ee05d`. 1,150정점·1,220면의 조절 메시 1개, 내장 원화 발췌 4장, 카메라 7개.
-- [원화·단색 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_head_clay_review.jpg) · [작업·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md). 콧대 주변·볼과 하관의 형태 검수 보류. 생성 차감 0, 모델 정식 납품 전.
+- [원화·단색 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/viya_head_clay_review.jpg) · [작업·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_form_v1/README.md). 프로듀서 지시로 직접 조형 두상과 파생본 폐기. 검수 파일은 실패 이력으로 보존한다. 생성 차감 0.
