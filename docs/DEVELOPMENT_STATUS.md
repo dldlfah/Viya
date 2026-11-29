@@ -2778,3 +2778,9 @@ PLAN_B_ART_RESTART.md에서 새 얼굴/헤어 기준 시안→동일인물 방�
 원격 `30d671caa22df8eb31865908f4c62bf5fac9779b`와 네 방향 파일 해시를 대조했다. 슬롯은 front, left, back, right 순으로 배치했고 좌우는 비야 본인의 측면이다. Tripo H3.1 multiview · detailed 형상 · standard 텍스처 · geometry 정렬 · align_image · 목표 50,000면을 적용한 작업 `c0f4a262-45ee-4d2a-9e07-17932813706f` 완료. 사전 견적 15, 실제 잔액 289→274. [생성·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/generation.json)에 작업 설정과 입력·출력 해시를 기재했다.
 
 [원출력 GLB](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_raw.glb)은 GLB 2.0, 메시 객체 1개, 48,648삼각형, 내장 색상 텍스처 2048×2048 한 장이다. Blender 가져오기 뒤 정면이 +X를 향하는 것을 확인해 카메라를 맞췄다. 정면·양 사선·양 측면·후면·55도 고각을 재질·단색 형상으로 렌더링한 [재질·형상 비교판](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg)를 보존했다. 코·입·턱의 옆선과 짙은 웨이브가 네 방향에서 이어진다. 정면 눈꺼풀·홍채는 원화보다 경계가 흐리고, 비대칭 앞머리가 55도 고각에서 한쪽 눈을 많이 가린다. 눈·머리카락·상부 복장이 한 흉상 메시 객체에 들어 있다. B-03-04 조형 작업의 검토 기준으로 채택했다. 플랜B 전체 완료 1/8.
+
+## 8.132. 플랜B B-03-04 — 정면 인상 1차 조형 (2026-11-29)
+
+원화는 도도하고 섹시한데 초안이 날렵해 보인다는 프로듀서 의견에 맞춰 정면 눈과 입, 하관 조형을 먼저 진행했다. 윗눈꺼풀을 미세하게 낮추고 갈색 홍채·윗속눈썹 윤곽을 재질에서 강조했다. 코 돌출을 줄이고 볼과 턱끝을 작게 조정했으며 입술에 낮은 채도의 장밋빛을 더했다. [정면 전후 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_expression_review.jpg) · [Blender 편집본](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_front_expression.blend).
+
+원격 기준 `6a1bda15d08f2a3e7c0aca24c7a9200efa484bf3`. Blender 4.3.2에서 7각도 전후를 같은 카메라·조명으로 렌더링했다. 재개방 검사에서 Basis 정점·면 인덱스·UV가 원출력과 일치했으며 2048×2048 색상 텍스처가 포함됐다. 셰이프 키에서 1,254개 정점이 움직였고 전후 법선이 90도 넘게 꺾인 삼각형은 0개였다. 원화의 비대칭 눈높이·속눈썹 선과 차이가 남고, 55도에서 앞머리가 한쪽 눈을 가린다. 안구와 헤어는 기존 흉상 메시 안에 있다. B-03-04 진행 중, 전체 완료 1/8, 비용 0. [검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/inspection.json).

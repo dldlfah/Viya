@@ -627,3 +627,8 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 
 - [원출력 GLB](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_raw.glb), 2,713,760바이트, SHA-256 `5dbd3bcbeb08ea957789eb06d63a62e87580e798a6034b013fdd9236b3cff4f5`. 메시 1개·48,648삼각형·2048×2048 내장 색상 텍스처 1장.
 - [재질·형상 비교판](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg), [생성·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/generation.json). 재질·단색 형상 7각도씩 검수했다. B-03-04 조형 검토 기준, 1건·15크레딧 차감·잔액 274.
+
+## 플랜B B-03-04 — 비야 정면 표정 1차 조형 (2026-11-29)
+
+- [Blender 편집본](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_front_expression.blend)은 원출력과 같은 Basis·면 및 UV를 포함하고, 정면의 시선·입매와 하관 조형을 셰이프 키와 재질 마스크로 조정할 수 있다. [정면 전후 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_expression_review.jpg)와 [검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/inspection.json)를 보존했다.
+- 7각도 전후 비교, 재개방 확인. 55도 앞머리/안구 구조 조형은 진행 중이다. 유료 생성 및 차감 0.

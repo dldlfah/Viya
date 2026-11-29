@@ -1,0 +1,86 @@
+{
+  "source_glb_sha256": "5dbd3bcbeb08ea957789eb06d63a62e87580e798a6034b013fdd9236b3cff4f5",
+  "blender": "4.3.2",
+  "vertices": 35415,
+  "faces": 48648,
+  "views": {
+    "front": [
+      0,
+      0
+    ],
+    "left_threequarter": [
+      45,
+      0
+    ],
+    "right_threequarter": [
+      -45,
+      0
+    ],
+    "left_profile": [
+      90,
+      0
+    ],
+    "right_profile": [
+      -90,
+      0
+    ],
+    "back": [
+      180,
+      0
+    ],
+    "high_55": [
+      0,
+      55
+    ]
+  },
+  "shape_key": "VIYA neutral expression refinement",
+  "changed_vertices": 1254,
+  "max_displacement": 0.008998481611770977,
+  "mask_vertices": 869,
+  "date_kst": "2026-11-29",
+  "stage": "B-03-04",
+  "status": "FRONT_EXPRESSION_REVIEW_PENDING",
+  "starting_commit": "6a1bda15d08f2a3e7c0aca24c7a9200efa484bf3",
+  "render_count": 14,
+  "review_goal": "Bring the original front view’s poised, mature gaze into the current 3D head.",
+  "original_reference": {
+    "path": "assets/characters/plan_b_viya/candidate_03/references/front.png",
+    "sha256": "28131fc01dbff28b3a5475ee2f73fcb37e5f9d7e81ab26477e9a1ce092b2b11b"
+  },
+  "modelling": {
+    "method": "Editable localized shape key and vertex masks on imported texture material",
+    "parts": "Upper lid, lower cheeks, chin and nose tip",
+    "surface": "Existing lashes and irises defined with localized pigment, muted rose lips and small lower-lip sheen"
+  },
+  "limitations": [
+    "55-degree eye occlusion from the front hair lock remains",
+    "The original illustration’s asymmetric gaze and line sharpness still differ",
+    "Eyes, hair and face remain in the imported mesh object"
+  ],
+  "reopen_verification": {
+    "reopened_blend": "viya_front_expression.blend",
+    "basis_vertices_exact": true,
+    "uv_exact": true,
+    "face_indices_exact": true,
+    "same_displacements_at_duplicate_positions": true,
+    "packed_native_texture": true,
+    "active_shape_key": "VIYA neutral expression refinement",
+    "changed_verts_over_1um_model_units": 1254,
+    "max_shift_model_units": 0.008998482418636466,
+    "triangles_normal_over_90_degrees": 0
+  },
+  "generation_submissions": 0,
+  "credits_charged_for_this_task": 0,
+  "outputs": [
+    {
+      "file": "viya_front_expression.blend",
+      "sha256": "61e9465548c556d31e2971d915112addb4ea217a085c0d47d02586e8d85b86a4",
+      "bytes": 3766526
+    },
+    {
+      "file": "viya_expression_review.jpg",
+      "sha256": "f5a1bfdf0368fb684d80a652c05dd8dba27387db8a1ec86011984d153a2b04b1",
+      "bytes": 387142
+    }
+  ]
+}

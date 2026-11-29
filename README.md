@@ -1,6 +1,6 @@
 # Viya — 모바일 서바이버 게임
 
-**플랜B B-03-03 두상 초안 제작.** Tripo H3.1 초안 한 개와 [7각도 재질·형상 비교](tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg)를 확보했다. 다음은 눈과 앞머리부터 조형하는 B-03-04다. [재제작 계획](docs/PLAN_B_ART_RESTART.md) · [현재 작업](docs/CURRENT_WORK.md).
+**플랜B B-03-04 정면 표정 조형.** 원화 정면의 눈매·입매를 기준으로 얼굴을 1차 수정했다. [정면 비교](tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_expression_review.jpg) · [현재 작업](docs/CURRENT_WORK.md).
 
 **기획세션 재개:** [기획세션 연계문서](docs/PLANNING_SESSION_HANDOFF.md)에서 결정/미결정·현재 챕터·다음 작업·외부 작업ID/비용·납품/연결/검증 상태를 확인한다. 새 기획세션마다 읽고 의미 있는 작업/사용자 결정 뒤 같은 문서를 갱신한다. 실제 최신 HEAD와CURRENT/NEXT를 함께 대조한다.
 

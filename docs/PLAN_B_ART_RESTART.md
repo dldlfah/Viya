@@ -2,7 +2,7 @@
 
 2026-11-29 KST · 기획·아트 · 시작 기준 `8d6b7eee4e822bf60e043ed69bfa07581cba22fb`
 
-B-03-03 두상 초안 확보 및 자체 검수를 마쳤다. [재질·형상 비교판](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg) · [생성·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/generation.json). 다음은 B-03-04 얼굴 구조·재질 조형이다.
+B-03-04 정면 표정 1차 조형을 검수했다. [정면 전후 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_expression_review.jpg) · [Blender 편집본](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_front_expression.blend). 현재 눈 구조와 55도 앞머리 가림을 조형하는 단계다.
 
 ## 1. 이번 결정과 재출발점
 
