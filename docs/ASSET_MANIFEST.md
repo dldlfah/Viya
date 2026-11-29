@@ -632,3 +632,7 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 
 - [Blender 편집본](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_front_expression.blend)은 원출력과 같은 Basis·면 및 UV를 포함하고, 정면의 시선·입매와 하관 조형을 셰이프 키와 재질 마스크로 조정할 수 있다. [정면 전후 비교](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/viya_expression_review.jpg)와 [검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/front_expression/inspection.json)를 보존했다.
 - 7각도 전후 비교 및 재개방 기록 보존. 기본형 미통과로 이 편집본도 제작 후보 제외. 유료 생성 및 차감 0.
+
+## 플랜B B-03-03 — 중립 두상 조형 작업 파일 (2026-11-29)
+
+- [두상 조형 작업 파일](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_workspace/viya_head_workspace.blend). 원화 4장 발췌를 내장한 Blender 작업 파일과 각도 검수 카메라 7개. 기본형 조형에 사용할 컬렉션을 비워 뒀다. [작업 파일·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_workspace/README.md).

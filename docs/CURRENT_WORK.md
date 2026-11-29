@@ -4,11 +4,11 @@
 
 새 기획세션은 [기획세션 연계문서](PLANNING_SESSION_HANDOFF.md)를 읽고 실제 최신 HEAD와 현재 작업을 대조한다.
 
-## 플랜B B-03-03 — 두상 기본형 미통과, 재설계
+## 플랜B B-03-03 — 새 두상 조형·검수 환경 준비
 
-프로듀서는 현재 비야의 얼굴형 자체가 잘못됐다고 판정했다. 기획·아트가 앞선 피드백을 표정 문제로 해석해 눈매와 입매를 국소 보정한 판단을 되돌린다. 원화는 눈 아래 볼의 폭이 남아 하관으로 완만하게 이어진다. 초안의 단색 렌더에서는 볼에서 턱으로 이어지는 윤곽이 이르게 좁아지고, 사선에서 입 주변이 볼보다 앞으로 도드라진다. [원화 얼굴 비교판](../tools/higgsfield/requests/plan_b/b03/face_reference_v1/review/face_reference_board.png) · [초안 단색·재질 렌더](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_draft/viya_head_review.jpg).
+새 중립 두상을 Blender에서 직접 조형하는 방식으로 첫 시험을 진행한다. 원화 네 장의 무변형 발췌와 정면·양 사선·양측면·후면·55도 고각 카메라를 하나의 Blender 파일에 넣었다. Blender 4.3.2에서 재개방과 임시 물체의 7각도 렌더를 확인했다. 기존 Tripo 두상과 표정 수정본은 얼굴형 미통과로 제작 후보에서 제외한 상태다. [두상 조형 작업 파일](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_workspace/viya_head_workspace.blend) · [작업 파일·검수 기록](../tools/higgsfield/requests/plan_b/b03/restart_plan/head_workspace/README.md).
 
-Tripo 두상과 그 위에서 작업한 Blender 표정 수정본을 제작 후보에서 제외했다. 원출력과 비교판은 검수 이력으로 보존한다. 새 중립 두상을 단색으로 놓고 정면·양쪽 45도 사선·양측면에서 볼의 폭과 볼륨, 턱이 좁아지기 시작하는 위치, 코·입·턱끝의 깊이를 원화와 비교한다. 이 각도에서 한 인물로 읽히는 기본형을 확보한 뒤 눈매·재질·앞머리로 진행한다. 새 자산 생성·조형·유료 제출·차감은 이번 모두 0이다. B-03 진행, 플랜B 전체 완료 1/8. [다음](NEXT_TASK.md).
+두상 컬렉션은 비워 둔 상태다. 새 메시로 볼·하관·코와 입 주변의 깊이를 잡고, 같은 두상의 단색 정면·양 사선·양측면을 원화와 대조한다. 새 모델 생성·유료 제출·차감 0. B-03 진행, 플랜B 전체 완료 1/8. [다음](NEXT_TASK.md).
 
 ## 이전 B-03-02 국소 편집 시험 — 전체 얼굴 품질과 구분
 
