@@ -584,3 +584,9 @@ ART-001의 기록된 정확한 해시 파일은 관련 검색에서 찾지 못�
 - [격리 패킷](../tools/higgsfield/requests/plan_b/b03/surface_refinement_v1/README.md): `viya_surface_refinement.blend` SHA`c0286c24ad4f5237d5f2bd9a6a219719c7e8dd960f273aa138b79ba5c0a57ee5`. 부모PROFILE SHAcaa48b59956e… 불변. 새SURFACE상대키·기존Basis/PROFILE키/원본PNG·마스크/UV·색 속성/면 연결·변환 보존. `.gdignore`로 게임 임포트 제외.
 - 설정/코드·실제 변경4,180정점의CSV·기준/기존키/새키·평가 메시 지문·눈테 간격·재개방/비교·체크섬. 4메시/18,033정점/35,157면과 모든X/Z 불변·최대Y차3.621358mm. 눈테 동일XZ83쌍 간격 양수/최소0.529997mm, 각 메시 경계/비다양체/0면적/비유한0·재개방 사선RGBA 동일. 전역 자기교차/접합·리그/닮음 합격 아님.
 - 얼굴 편집본/전체 얼굴 자체 검수·05 전. 입 중앙/인중/코→상순·눈매/색 경계/턱·목 보완 필요. 독립 안구/리그·머리/몸·총기/정식GLB/게임 납품 아님. 원화4장/부모/모든 과거 자산·2D36클립363/임시3D·전투/저장 규칙 보존, 유료0/전체1/8.
+
+
+## 플랜B B-03 — 기존 얼굴 경로 중단/중립 기본형 방법 기록 (2026-11-29)
+
+- 현재 기존 `surface_refinement_v1/viya_surface_refinement.blend` SHAc0286c24ad4f5237d5f2bd9a6a219719c7e8dd960f273aa138b79ba5c0a57ee5는 **보존한 진단 이력/국소 보정 중단**이다. 모델·원화/과거 파일 바이트 변경0. 다음 편집의 의무 기반/승인 캐릭터로 간주하지 않는다.
+- [새 방법 기록](../tools/higgsfield/requests/plan_b/b03/neutral_character_method_v1/README.md)과 `capabilities.json`은 현재 카탈로그/입력·옵션 조사와 브리프다. 새 모델/이미지·게임 리소스 납품이 아니다. Tripo H3.1 다방향/P2 조회만 수행했고 제출/차감·가격 견적/잔액 조회0. 전체1/8/B-03방법 재설계/최종 승인 전.

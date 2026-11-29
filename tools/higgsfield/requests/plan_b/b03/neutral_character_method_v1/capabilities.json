@@ -1,0 +1,235 @@
+{
+  "checked_at": "2026-11-29 KST",
+  "kind": "read_only_catalog_and_model_schema",
+  "generation_submitted": false,
+  "quote_requested": false,
+  "spent_credits": 0,
+  "current_balance_checked": false,
+  "models": [
+    {
+      "id": "tripo_h3_1_multiview_to_3d",
+      "name": "Tripo H3.1 Multiview to 3D",
+      "provider": "Tripo",
+      "medias": [
+        {
+          "name": "medias",
+          "type": "image",
+          "roles": [
+            "image_references"
+          ],
+          "description": "Media roles: image_references — 2-4 views ordered as front, left, back, right. (array, max 4)"
+        }
+      ],
+      "parameters": [
+        {
+          "name": "face_limit",
+          "required": "optional",
+          "type": "number",
+          "description": "Target number of mesh faces. Leave unset for adaptive geometry. Whole number.",
+          "min": 1000,
+          "max": 2000000,
+          "nullable": true
+        },
+        {
+          "name": "texture",
+          "required": "optional",
+          "type": "bool",
+          "description": "Generate textures for the model.",
+          "default": true
+        },
+        {
+          "name": "pbr",
+          "required": "optional",
+          "type": "bool",
+          "description": "Generate PBR materials. Enabling PBR also enables textures.",
+          "default": true
+        },
+        {
+          "name": "texture_seed",
+          "required": "optional",
+          "type": "number",
+          "description": "Random seed for texture generation. Whole number.",
+          "nullable": true
+        },
+        {
+          "name": "texture_quality",
+          "required": "optional",
+          "type": "string",
+          "description": "Texture detail level.",
+          "options": [
+            "standard",
+            "detailed"
+          ],
+          "default": "standard"
+        },
+        {
+          "name": "geometry_quality",
+          "required": "optional",
+          "type": "string",
+          "description": "Geometry detail level.",
+          "options": [
+            "standard",
+            "detailed"
+          ],
+          "default": "standard"
+        },
+        {
+          "name": "quad",
+          "required": "optional",
+          "type": "bool",
+          "description": "Generate a quad mesh.",
+          "default": false
+        },
+        {
+          "name": "texture_alignment",
+          "required": "optional",
+          "type": "string",
+          "description": "Align textures to the source image or generated geometry.",
+          "options": [
+            "original_image",
+            "geometry"
+          ],
+          "default": "original_image"
+        },
+        {
+          "name": "auto_size",
+          "required": "optional",
+          "type": "bool",
+          "description": "Scale the model to real-world dimensions.",
+          "default": false
+        },
+        {
+          "name": "orientation",
+          "required": "optional",
+          "type": "string",
+          "description": "Keep the default orientation or align it to the source image.",
+          "options": [
+            "default",
+            "align_image"
+          ],
+          "default": "default"
+        }
+      ]
+    },
+    {
+      "id": "tripo_p2_image_to_3d",
+      "name": "Tripo P2 Image to 3D",
+      "provider": "Tripo",
+      "medias": [
+        {
+          "name": "medias",
+          "type": "image",
+          "roles": [
+            "image_references"
+          ],
+          "description": "Media roles: image_references — One source image of the subject to reconstruct in 3D. (array, max 1)"
+        }
+      ],
+      "parameters": [
+        {
+          "name": "face_limit",
+          "required": "optional",
+          "type": "number",
+          "description": "Maximum mesh face count; at most 25000 when quad is enabled. Whole number.",
+          "min": 48,
+          "max": 50000,
+          "nullable": true
+        },
+        {
+          "name": "texture",
+          "required": "optional",
+          "type": "bool",
+          "description": "Generate textures for the model.",
+          "default": true
+        },
+        {
+          "name": "pbr",
+          "required": "optional",
+          "type": "bool",
+          "description": "Generate PBR material maps. Also enables textures.",
+          "default": true
+        },
+        {
+          "name": "seed",
+          "required": "optional",
+          "type": "number",
+          "description": "Random seed for geometry generation. Whole number.",
+          "nullable": true
+        },
+        {
+          "name": "texture_seed",
+          "required": "optional",
+          "type": "number",
+          "description": "Random seed for texture generation. Whole number.",
+          "nullable": true
+        },
+        {
+          "name": "texture_quality",
+          "required": "optional",
+          "type": "string",
+          "description": "Texture detail level.",
+          "options": [
+            "fast",
+            "standard",
+            "detailed",
+            "extreme"
+          ],
+          "default": "standard"
+        },
+        {
+          "name": "texture_version",
+          "required": "optional",
+          "type": "string",
+          "description": "Texture generator version. Fast requires v3.5-20260815.",
+          "options": [
+            "v3.5-20260815",
+            "v3.0-20250812",
+            "v2.5-20250123"
+          ],
+          "nullable": true
+        },
+        {
+          "name": "delight",
+          "required": "optional",
+          "type": "bool",
+          "description": "Remove baked-in lighting before texturing with v3.5.",
+          "default": true
+        },
+        {
+          "name": "auto_size",
+          "required": "optional",
+          "type": "bool",
+          "description": "Scale the model to real-world dimensions in meters.",
+          "default": false
+        },
+        {
+          "name": "export_uv",
+          "required": "optional",
+          "type": "bool",
+          "description": "Generate UV coordinates for texturing.",
+          "default": true
+        },
+        {
+          "name": "export_orientation",
+          "required": "optional",
+          "type": "string",
+          "description": "Forward axis of the exported model.",
+          "options": [
+            "+x",
+            "-x",
+            "-y",
+            "+y"
+          ],
+          "nullable": true
+        },
+        {
+          "name": "quad",
+          "required": "optional",
+          "type": "bool",
+          "description": "Generate quadrilateral mesh topology.",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
